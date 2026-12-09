@@ -1,0 +1,10 @@
+.env
+.env.*
+!.env.example
+local.env
+env.local
+node_modules/
+.next/
+.vercel/
+data/raw/
+data/reference/

@@ -1,0 +1,4855 @@
+{
+  "schemaVersion": 1,
+  "kind": "synthetic POC fixtures; NOT real offers or verified specifications",
+  "reference": "data/reference/apify-summary.json",
+  "referenceCapturedAt": "2026-11-24T02:10:46.107Z",
+  "notes": [
+    "All individual vehicle records, attributes, prices, locations, source assignments and events are fabricated for UX testing. Some price and mileage baselines use aggregate reference medians; requested model classification in source was not verified.",
+    "No seller personal data, original listing IDs, listing links, or copied images.",
+    "No actual market coverage or running costs can be inferred. Dates represent the simulated demo timeline.",
+    "The UI must derive result counts, distinct vehicles and price changes from fixture state rather than hardcode them."
+  ],
+  "vehicles": [
+    {
+      "id": "demo-v001",
+      "make": "Mercedes-Benz",
+      "model": "C 43 AMG",
+      "registrationYear": 2018,
+      "registrationMonth": 1,
+      "mileageKm": 40000,
+      "powerPs": 390,
+      "cylinders": 6,
+      "fuel": "Benzin",
+      "bodyType": "Coupé",
+      "color": "Schwarz",
+      "gearbox": "Automatik",
+      "drive": "Allrad",
+      "location": {
+        "city": "Düsseldorf",
+        "country": "DE"
+      },
+      "specs": {
+        "consumptionL100km": 9.3,
+        "co2Gkm": 213,
+        "acceleration0100Sec": 4.7,
+        "kind": "illustrative mock assumptions, not verified vehicle specifications"
+      },
+      "image": null,
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v002",
+      "make": "Mercedes-Benz",
+      "model": "C 43 AMG",
+      "registrationYear": 2019,
+      "registrationMonth": 3,
+      "mileageKm": 65000,
+      "powerPs": 390,
+      "cylinders": 6,
+      "fuel": "Benzin",
+      "bodyType": "Limousine",
+      "color": "Weiß",
+      "gearbox": "Automatik",
+      "drive": "Allrad",
+      "location": {
+        "city": "Köln",
+        "country": "DE"
+      },
+      "specs": {
+        "consumptionL100km": 9.3,
+        "co2Gkm": 213,
+        "acceleration0100Sec": 4.7,
+        "kind": "illustrative mock assumptions, not verified vehicle specifications"
+      },
+      "image": null,
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v003",
+      "make": "Mercedes-Benz",
+      "model": "C 43 AMG",
+      "registrationYear": 2019,
+      "registrationMonth": 5,
+      "mileageKm": 95000,
+      "powerPs": 390,
+      "cylinders": 6,
+      "fuel": "Benzin",
+      "bodyType": "Cabrio",
+      "color": "Grün",
+      "gearbox": "Automatik",
+      "drive": "Allrad",
+      "location": {
+        "city": "Essen",
+        "country": "DE"
+      },
+      "specs": {
+        "consumptionL100km": 9.3,
+        "co2Gkm": 213,
+        "acceleration0100Sec": 4.7,
+        "kind": "illustrative mock assumptions, not verified vehicle specifications"
+      },
+      "image": null,
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v004",
+      "make": "Mercedes-Benz",
+      "model": "C 43 AMG",
+      "registrationYear": 2020,
+      "registrationMonth": 7,
+      "mileageKm": 110000,
+      "powerPs": 390,
+      "cylinders": 6,
+      "fuel": "Benzin",
+      "bodyType": "Coupé",
+      "color": "Grau",
+      "gearbox": "Automatik",
+      "drive": "Allrad",
+      "location": {
+        "city": "Dortmund",
+        "country": "DE"
+      },
+      "specs": {
+        "consumptionL100km": 9.3,
+        "co2Gkm": 213,
+        "acceleration0100Sec": 4.7,
+        "kind": "illustrative mock assumptions, not verified vehicle specifications"
+      },
+      "image": null,
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v005",
+      "make": "Mercedes-Benz",
+      "model": "C 43 AMG",
+      "registrationYear": 2017,
+      "registrationMonth": 9,
+      "mileageKm": 130000,
+      "powerPs": 390,
+      "cylinders": 6,
+      "fuel": "Benzin",
+      "bodyType": "Limousine",
+      "color": "Silber",
+      "gearbox": "Automatik",
+      "drive": "Allrad",
+      "location": {
+        "city": "Münster",
+        "country": "DE"
+      },
+      "specs": {
+        "consumptionL100km": 9.3,
+        "co2Gkm": 213,
+        "acceleration0100Sec": 4.7,
+        "kind": "illustrative mock assumptions, not verified vehicle specifications"
+      },
+      "image": null,
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v006",
+      "make": "Mercedes-Benz",
+      "model": "C 43 AMG",
+      "registrationYear": 2019,
+      "registrationMonth": 11,
+      "mileageKm": 75000,
+      "powerPs": 390,
+      "cylinders": 6,
+      "fuel": "Benzin",
+      "bodyType": "Cabrio",
+      "color": null,
+      "gearbox": "Automatik",
+      "drive": "Allrad",
+      "location": {
+        "city": "Hamburg",
+        "country": "DE"
+      },
+      "specs": {
+        "consumptionL100km": 9.3,
+        "co2Gkm": 213,
+        "acceleration0100Sec": 4.7,
+        "kind": "illustrative mock assumptions, not verified vehicle specifications"
+      },
+      "image": null,
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v007",
+      "make": "Mercedes-Benz",
+      "model": "E 53 AMG",
+      "registrationYear": 2019,
+      "registrationMonth": 4,
+      "mileageKm": 58000,
+      "powerPs": 435,
+      "cylinders": 6,
+      "fuel": "Benzin",
+      "bodyType": "Coupé",
+      "color": "Grau",
+      "gearbox": "Automatik",
+      "drive": "Allrad",
+      "location": {
+        "city": "Köln",
+        "country": "DE"
+      },
+      "specs": {
+        "consumptionL100km": 9.5,
+        "co2Gkm": 218,
+        "acceleration0100Sec": 4.5,
+        "kind": "illustrative mock assumptions, not verified vehicle specifications"
+      },
+      "image": null,
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v008",
+      "make": "Mercedes-Benz",
+      "model": "E 53 AMG",
+      "registrationYear": 2020,
+      "registrationMonth": 6,
+      "mileageKm": 83000,
+      "powerPs": 435,
+      "cylinders": 6,
+      "fuel": "Benzin",
+      "bodyType": "Limousine",
+      "color": "Silber",
+      "gearbox": "Automatik",
+      "drive": "Allrad",
+      "location": {
+        "city": "Essen",
+        "country": "DE"
+      },
+      "specs": {
+        "consumptionL100km": 9.5,
+        "co2Gkm": 218,
+        "acceleration0100Sec": 4.5,
+        "kind": "illustrative mock assumptions, not verified vehicle specifications"
+      },
+      "image": null,
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v009",
+      "make": "Mercedes-Benz",
+      "model": "E 53 AMG",
+      "registrationYear": 2020,
+      "registrationMonth": 8,
+      "mileageKm": 113000,
+      "powerPs": 435,
+      "cylinders": 6,
+      "fuel": "Benzin",
+      "bodyType": "Cabrio",
+      "color": "Braun",
+      "gearbox": "Automatik",
+      "drive": "Allrad",
+      "location": {
+        "city": "Dortmund",
+        "country": "DE"
+      },
+      "specs": {
+        "consumptionL100km": 9.5,
+        "co2Gkm": 218,
+        "acceleration0100Sec": 4.5,
+        "kind": "illustrative mock assumptions, not verified vehicle specifications"
+      },
+      "image": null,
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v010",
+      "make": "Mercedes-Benz",
+      "model": "E 53 AMG",
+      "registrationYear": 2021,
+      "registrationMonth": 10,
+      "mileageKm": 128000,
+      "powerPs": 435,
+      "cylinders": 6,
+      "fuel": "Benzin",
+      "bodyType": "Coupé",
+      "color": "Blau",
+      "gearbox": "Automatik",
+      "drive": "Allrad",
+      "location": {
+        "city": "Münster",
+        "country": "DE"
+      },
+      "specs": {
+        "consumptionL100km": 9.5,
+        "co2Gkm": 218,
+        "acceleration0100Sec": 4.5,
+        "kind": "illustrative mock assumptions, not verified vehicle specifications"
+      },
+      "image": null,
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v011",
+      "make": "Mercedes-Benz",
+      "model": "E 53 AMG",
+      "registrationYear": 2018,
+      "registrationMonth": 12,
+      "mileageKm": 148000,
+      "powerPs": 435,
+      "cylinders": 6,
+      "fuel": "Benzin",
+      "bodyType": "Limousine",
+      "color": "Rot",
+      "gearbox": "Automatik",
+      "drive": "Allrad",
+      "location": {
+        "city": "Hamburg",
+        "country": "DE"
+      },
+      "specs": {
+        "consumptionL100km": 9.5,
+        "co2Gkm": 218,
+        "acceleration0100Sec": 4.5,
+        "kind": "illustrative mock assumptions, not verified vehicle specifications"
+      },
+      "image": null,
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v012",
+      "make": "Mercedes-Benz",
+      "model": "E 53 AMG",
+      "registrationYear": 2020,
+      "registrationMonth": 2,
+      "mileageKm": 93000,
+      "powerPs": 435,
+      "cylinders": 6,
+      "fuel": "Benzin",
+      "bodyType": "Cabrio",
+      "color": "Schwarz",
+      "gearbox": "Automatik",
+      "drive": "Allrad",
+      "location": {
+        "city": "Frankfurt",
+        "country": "DE"
+      },
+      "specs": {
+        "consumptionL100km": 9.5,
+        "co2Gkm": 218,
+        "acceleration0100Sec": 4.5,
+        "kind": "illustrative mock assumptions, not verified vehicle specifications"
+      },
+      "image": null,
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v013",
+      "make": "Mercedes-Benz",
+      "model": "E 500",
+      "registrationYear": 2015,
+      "registrationMonth": 7,
+      "mileageKm": 111000,
+      "powerPs": 408,
+      "cylinders": 8,
+      "fuel": "Benzin",
+      "bodyType": "Limousine",
+      "color": "Blau",
+      "gearbox": "Automatik",
+      "drive": "Allrad",
+      "location": {
+        "city": "Essen",
+        "country": "DE"
+      },
+      "specs": {
+        "consumptionL100km": 10.2,
+        "co2Gkm": 234,
+        "acceleration0100Sec": 5.2,
+        "kind": "illustrative mock assumptions, not verified vehicle specifications"
+      },
+      "image": null,
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v014",
+      "make": "Mercedes-Benz",
+      "model": "E 500",
+      "registrationYear": 2016,
+      "registrationMonth": 9,
+      "mileageKm": 136000,
+      "powerPs": 408,
+      "cylinders": 8,
+      "fuel": "Benzin",
+      "bodyType": "Coupé",
+      "color": "Rot",
+      "gearbox": "Automatik",
+      "drive": "Allrad",
+      "location": {
+        "city": "Dortmund",
+        "country": "DE"
+      },
+      "specs": {
+        "consumptionL100km": 10.2,
+        "co2Gkm": 234,
+        "acceleration0100Sec": 5.2,
+        "kind": "illustrative mock assumptions, not verified vehicle specifications"
+      },
+      "image": null,
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v015",
+      "make": "Mercedes-Benz",
+      "model": "E 500",
+      "registrationYear": 2016,
+      "registrationMonth": 11,
+      "mileageKm": 166000,
+      "powerPs": 408,
+      "cylinders": 8,
+      "fuel": "Benzin",
+      "bodyType": "Cabrio",
+      "color": "Schwarz",
+      "gearbox": "Automatik",
+      "drive": "Allrad",
+      "location": {
+        "city": "Münster",
+        "country": "DE"
+      },
+      "specs": {
+        "consumptionL100km": 10.2,
+        "co2Gkm": 234,
+        "acceleration0100Sec": 5.2,
+        "kind": "illustrative mock assumptions, not verified vehicle specifications"
+      },
+      "image": null,
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v016",
+      "make": "Mercedes-Benz",
+      "model": "E 500",
+      "registrationYear": 2017,
+      "registrationMonth": 1,
+      "mileageKm": 181000,
+      "powerPs": 408,
+      "cylinders": 8,
+      "fuel": "Benzin",
+      "bodyType": "Limousine",
+      "color": "Weiß",
+      "gearbox": "Automatik",
+      "drive": "Allrad",
+      "location": {
+        "city": "Hamburg",
+        "country": "DE"
+      },
+      "specs": {
+        "consumptionL100km": 10.2,
+        "co2Gkm": 234,
+        "acceleration0100Sec": 5.2,
+        "kind": "illustrative mock assumptions, not verified vehicle specifications"
+      },
+      "image": null,
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v017",
+      "make": "Mercedes-Benz",
+      "model": "E 500",
+      "registrationYear": 2014,
+      "registrationMonth": 3,
+      "mileageKm": 201000,
+      "powerPs": 408,
+      "cylinders": 8,
+      "fuel": "Benzin",
+      "bodyType": "Coupé",
+      "color": "Grün",
+      "gearbox": "Automatik",
+      "drive": "Allrad",
+      "location": {
+        "city": "Frankfurt",
+        "country": "DE"
+      },
+      "specs": {
+        "consumptionL100km": 10.2,
+        "co2Gkm": 234,
+        "acceleration0100Sec": 5.2,
+        "kind": "illustrative mock assumptions, not verified vehicle specifications"
+      },
+      "image": null,
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v018",
+      "make": "Mercedes-Benz",
+      "model": "E 500",
+      "registrationYear": 2016,
+      "registrationMonth": 5,
+      "mileageKm": 146000,
+      "powerPs": 408,
+      "cylinders": 8,
+      "fuel": "Benzin",
+      "bodyType": "Cabrio",
+      "color": "Grau",
+      "gearbox": "Automatik",
+      "drive": "Allrad",
+      "location": {
+        "city": "Stuttgart",
+        "country": "DE"
+      },
+      "specs": {
+        "consumptionL100km": 10.2,
+        "co2Gkm": 234,
+        "acceleration0100Sec": 5.2,
+        "kind": "illustrative mock assumptions, not verified vehicle specifications"
+      },
+      "image": null,
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v019",
+      "make": "Mercedes-Benz",
+      "model": "C 63 AMG",
+      "registrationYear": 2017,
+      "registrationMonth": 10,
+      "mileageKm": 65000,
+      "powerPs": 476,
+      "cylinders": 8,
+      "fuel": "Benzin",
+      "bodyType": "Coupé",
+      "color": "Weiß",
+      "gearbox": "Automatik",
+      "drive": "Hinterrad",
+      "location": {
+        "city": "Dortmund",
+        "country": "DE"
+      },
+      "specs": {
+        "consumptionL100km": 11.2,
+        "co2Gkm": 257,
+        "acceleration0100Sec": 4.1,
+        "kind": "illustrative mock assumptions, not verified vehicle specifications"
+      },
+      "image": null,
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v020",
+      "make": "Mercedes-Benz",
+      "model": "C 63 AMG",
+      "registrationYear": 2018,
+      "registrationMonth": 12,
+      "mileageKm": 90000,
+      "powerPs": 476,
+      "cylinders": 8,
+      "fuel": "Benzin",
+      "bodyType": "Limousine",
+      "color": "Grün",
+      "gearbox": "Automatik",
+      "drive": "Hinterrad",
+      "location": {
+        "city": "Münster",
+        "country": "DE"
+      },
+      "specs": {
+        "consumptionL100km": 11.2,
+        "co2Gkm": 257,
+        "acceleration0100Sec": 4.1,
+        "kind": "illustrative mock assumptions, not verified vehicle specifications"
+      },
+      "image": null,
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v021",
+      "make": "Mercedes-Benz",
+      "model": "C 63 AMG",
+      "registrationYear": 2018,
+      "registrationMonth": 2,
+      "mileageKm": 120000,
+      "powerPs": 476,
+      "cylinders": 8,
+      "fuel": "Benzin",
+      "bodyType": "Cabrio",
+      "color": "Grau",
+      "gearbox": "Automatik",
+      "drive": "Hinterrad",
+      "location": {
+        "city": "Hamburg",
+        "country": "DE"
+      },
+      "specs": {
+        "consumptionL100km": 11.2,
+        "co2Gkm": 257,
+        "acceleration0100Sec": 4.1,
+        "kind": "illustrative mock assumptions, not verified vehicle specifications"
+      },
+      "image": null,
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v022",
+      "make": "Mercedes-Benz",
+      "model": "C 63 AMG",
+      "registrationYear": 2019,
+      "registrationMonth": 4,
+      "mileageKm": 135000,
+      "powerPs": 476,
+      "cylinders": 8,
+      "fuel": "Benzin",
+      "bodyType": "Coupé",
+      "color": "Silber",
+      "gearbox": "Automatik",
+      "drive": "Hinterrad",
+      "location": {
+        "city": "Frankfurt",
+        "country": "DE"
+      },
+      "specs": {
+        "consumptionL100km": 11.2,
+        "co2Gkm": 257,
+        "acceleration0100Sec": 4.1,
+        "kind": "illustrative mock assumptions, not verified vehicle specifications"
+      },
+      "image": null,
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v023",
+      "make": "Mercedes-Benz",
+      "model": "C 63 AMG",
+      "registrationYear": 2016,
+      "registrationMonth": 6,
+      "mileageKm": 155000,
+      "powerPs": 476,
+      "cylinders": 8,
+      "fuel": "Benzin",
+      "bodyType": "Limousine",
+      "color": "Braun",
+      "gearbox": "Automatik",
+      "drive": "Hinterrad",
+      "location": {
+        "city": "Stuttgart",
+        "country": "DE"
+      },
+      "specs": {
+        "consumptionL100km": 11.2,
+        "co2Gkm": 257,
+        "acceleration0100Sec": 4.1,
+        "kind": "illustrative mock assumptions, not verified vehicle specifications"
+      },
+      "image": null,
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v024",
+      "make": "Mercedes-Benz",
+      "model": "C 63 AMG",
+      "registrationYear": 2018,
+      "registrationMonth": 8,
+      "mileageKm": 100000,
+      "powerPs": 476,
+      "cylinders": 8,
+      "fuel": "Benzin",
+      "bodyType": "Cabrio",
+      "color": "Blau",
+      "gearbox": "Automatik",
+      "drive": "Hinterrad",
+      "location": {
+        "city": "Berlin",
+        "country": "DE"
+      },
+      "specs": {
+        "consumptionL100km": 11.2,
+        "co2Gkm": 257,
+        "acceleration0100Sec": 4.1,
+        "kind": "illustrative mock assumptions, not verified vehicle specifications"
+      },
+      "image": null,
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v025",
+      "make": "BMW",
+      "model": "M440i",
+      "registrationYear": 2021,
+      "registrationMonth": 1,
+      "mileageKm": 28000,
+      "powerPs": 374,
+      "cylinders": 6,
+      "fuel": "Benzin",
+      "bodyType": "Coupé",
+      "color": "Silber",
+      "gearbox": "Automatik",
+      "drive": "Allrad",
+      "location": {
+        "city": "Münster",
+        "country": "DE"
+      },
+      "specs": {
+        "consumptionL100km": 8.4,
+        "co2Gkm": 193,
+        "acceleration0100Sec": 4.5,
+        "kind": "illustrative mock assumptions, not verified vehicle specifications"
+      },
+      "image": null,
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v026",
+      "make": "BMW",
+      "model": "M440i",
+      "registrationYear": 2022,
+      "registrationMonth": 3,
+      "mileageKm": 53000,
+      "powerPs": 374,
+      "cylinders": 6,
+      "fuel": "Benzin",
+      "bodyType": "Cabrio",
+      "color": "Braun",
+      "gearbox": "Automatik",
+      "drive": "Allrad",
+      "location": {
+        "city": "Hamburg",
+        "country": "DE"
+      },
+      "specs": {
+        "consumptionL100km": 8.4,
+        "co2Gkm": 193,
+        "acceleration0100Sec": 4.5,
+        "kind": "illustrative mock assumptions, not verified vehicle specifications"
+      },
+      "image": null,
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v027",
+      "make": "BMW",
+      "model": "M440i",
+      "registrationYear": 2022,
+      "registrationMonth": 5,
+      "mileageKm": 83000,
+      "powerPs": 374,
+      "cylinders": 6,
+      "fuel": "Benzin",
+      "bodyType": "Gran Coupé",
+      "color": "Blau",
+      "gearbox": "Automatik",
+      "drive": "Allrad",
+      "location": {
+        "city": "Frankfurt",
+        "country": "DE"
+      },
+      "specs": {
+        "consumptionL100km": 8.4,
+        "co2Gkm": 193,
+        "acceleration0100Sec": 4.5,
+        "kind": "illustrative mock assumptions, not verified vehicle specifications"
+      },
+      "image": null,
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v028",
+      "make": "BMW",
+      "model": "M440i",
+      "registrationYear": 2023,
+      "registrationMonth": 7,
+      "mileageKm": 98000,
+      "powerPs": 374,
+      "cylinders": 6,
+      "fuel": "Benzin",
+      "bodyType": "Coupé",
+      "color": "Rot",
+      "gearbox": "Automatik",
+      "drive": "Allrad",
+      "location": {
+        "city": "Stuttgart",
+        "country": "DE"
+      },
+      "specs": {
+        "consumptionL100km": 8.4,
+        "co2Gkm": 193,
+        "acceleration0100Sec": 4.5,
+        "kind": "illustrative mock assumptions, not verified vehicle specifications"
+      },
+      "image": null,
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v029",
+      "make": "BMW",
+      "model": "M440i",
+      "registrationYear": 2020,
+      "registrationMonth": 9,
+      "mileageKm": 118000,
+      "powerPs": 374,
+      "cylinders": 6,
+      "fuel": "Benzin",
+      "bodyType": "Cabrio",
+      "color": "Schwarz",
+      "gearbox": "Automatik",
+      "drive": "Allrad",
+      "location": {
+        "city": "Berlin",
+        "country": "DE"
+      },
+      "specs": {
+        "consumptionL100km": 8.4,
+        "co2Gkm": 193,
+        "acceleration0100Sec": 4.5,
+        "kind": "illustrative mock assumptions, not verified vehicle specifications"
+      },
+      "image": null,
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v030",
+      "make": "BMW",
+      "model": "M440i",
+      "registrationYear": 2022,
+      "registrationMonth": 11,
+      "mileageKm": 63000,
+      "powerPs": 374,
+      "cylinders": 6,
+      "fuel": "Benzin",
+      "bodyType": "Gran Coupé",
+      "color": null,
+      "gearbox": "Automatik",
+      "drive": "Allrad",
+      "location": {
+        "city": "Ahlen",
+        "country": "DE"
+      },
+      "specs": {
+        "consumptionL100km": 8.4,
+        "co2Gkm": 193,
+        "acceleration0100Sec": 4.5,
+        "kind": "illustrative mock assumptions, not verified vehicle specifications"
+      },
+      "image": null,
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v031",
+      "make": "BMW",
+      "model": "M340i",
+      "registrationYear": 2022,
+      "registrationMonth": 4,
+      "mileageKm": 36000,
+      "powerPs": 374,
+      "cylinders": 6,
+      "fuel": "Benzin",
+      "bodyType": "Limousine",
+      "color": "Rot",
+      "gearbox": "Automatik",
+      "drive": "Allrad",
+      "location": {
+        "city": "Hamburg",
+        "country": "DE"
+      },
+      "specs": {
+        "consumptionL100km": 8.3,
+        "co2Gkm": 190,
+        "acceleration0100Sec": 4.5,
+        "kind": "illustrative mock assumptions, not verified vehicle specifications"
+      },
+      "image": null,
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v032",
+      "make": "BMW",
+      "model": "M340i",
+      "registrationYear": 2023,
+      "registrationMonth": 6,
+      "mileageKm": 61000,
+      "powerPs": 374,
+      "cylinders": 6,
+      "fuel": "Benzin",
+      "bodyType": "Kombi",
+      "color": "Schwarz",
+      "gearbox": "Automatik",
+      "drive": "Allrad",
+      "location": {
+        "city": "Frankfurt",
+        "country": "DE"
+      },
+      "specs": {
+        "consumptionL100km": 8.3,
+        "co2Gkm": 190,
+        "acceleration0100Sec": 4.5,
+        "kind": "illustrative mock assumptions, not verified vehicle specifications"
+      },
+      "image": null,
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v033",
+      "make": "BMW",
+      "model": "M340i",
+      "registrationYear": 2023,
+      "registrationMonth": 8,
+      "mileageKm": 91000,
+      "powerPs": 374,
+      "cylinders": 6,
+      "fuel": "Benzin",
+      "bodyType": "Limousine",
+      "color": "Weiß",
+      "gearbox": "Automatik",
+      "drive": "Allrad",
+      "location": {
+        "city": "Stuttgart",
+        "country": "DE"
+      },
+      "specs": {
+        "consumptionL100km": 8.3,
+        "co2Gkm": 190,
+        "acceleration0100Sec": 4.5,
+        "kind": "illustrative mock assumptions, not verified vehicle specifications"
+      },
+      "image": null,
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v034",
+      "make": "BMW",
+      "model": "M340i",
+      "registrationYear": 2024,
+      "registrationMonth": 10,
+      "mileageKm": 106000,
+      "powerPs": 374,
+      "cylinders": 6,
+      "fuel": "Benzin",
+      "bodyType": "Kombi",
+      "color": "Grün",
+      "gearbox": "Automatik",
+      "drive": "Allrad",
+      "location": {
+        "city": "Berlin",
+        "country": "DE"
+      },
+      "specs": {
+        "consumptionL100km": 8.3,
+        "co2Gkm": 190,
+        "acceleration0100Sec": 4.5,
+        "kind": "illustrative mock assumptions, not verified vehicle specifications"
+      },
+      "image": null,
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v035",
+      "make": "BMW",
+      "model": "M340i",
+      "registrationYear": 2021,
+      "registrationMonth": 12,
+      "mileageKm": 126000,
+      "powerPs": 374,
+      "cylinders": 6,
+      "fuel": "Benzin",
+      "bodyType": "Limousine",
+      "color": "Grau",
+      "gearbox": "Automatik",
+      "drive": "Allrad",
+      "location": {
+        "city": "Ahlen",
+        "country": "DE"
+      },
+      "specs": {
+        "consumptionL100km": 8.3,
+        "co2Gkm": 190,
+        "acceleration0100Sec": 4.5,
+        "kind": "illustrative mock assumptions, not verified vehicle specifications"
+      },
+      "image": null,
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v036",
+      "make": "BMW",
+      "model": "M340i",
+      "registrationYear": 2023,
+      "registrationMonth": 2,
+      "mileageKm": 71000,
+      "powerPs": 374,
+      "cylinders": 6,
+      "fuel": "Benzin",
+      "bodyType": "Kombi",
+      "color": "Silber",
+      "gearbox": "Automatik",
+      "drive": "Allrad",
+      "location": {
+        "city": "Düsseldorf",
+        "country": "DE"
+      },
+      "specs": {
+        "consumptionL100km": 8.3,
+        "co2Gkm": 190,
+        "acceleration0100Sec": 4.5,
+        "kind": "illustrative mock assumptions, not verified vehicle specifications"
+      },
+      "image": null,
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v037",
+      "make": "BMW",
+      "model": "M550i",
+      "registrationYear": 2018,
+      "registrationMonth": 7,
+      "mileageKm": 60000,
+      "powerPs": 462,
+      "cylinders": 8,
+      "fuel": "Benzin",
+      "bodyType": "Limousine",
+      "color": "Grün",
+      "gearbox": "Automatik",
+      "drive": "Allrad",
+      "location": {
+        "city": "Frankfurt",
+        "country": "DE"
+      },
+      "specs": {
+        "consumptionL100km": 10.5,
+        "co2Gkm": 241,
+        "acceleration0100Sec": 4,
+        "kind": "illustrative mock assumptions, not verified vehicle specifications"
+      },
+      "image": null,
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v038",
+      "make": "BMW",
+      "model": "M550i",
+      "registrationYear": 2019,
+      "registrationMonth": 9,
+      "mileageKm": 85000,
+      "powerPs": 462,
+      "cylinders": 8,
+      "fuel": "Benzin",
+      "bodyType": "Limousine",
+      "color": "Grau",
+      "gearbox": "Automatik",
+      "drive": "Allrad",
+      "location": {
+        "city": "Stuttgart",
+        "country": "DE"
+      },
+      "specs": {
+        "consumptionL100km": 10.5,
+        "co2Gkm": 241,
+        "acceleration0100Sec": 4,
+        "kind": "illustrative mock assumptions, not verified vehicle specifications"
+      },
+      "image": null,
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v039",
+      "make": "BMW",
+      "model": "M550i",
+      "registrationYear": 2019,
+      "registrationMonth": 11,
+      "mileageKm": 115000,
+      "powerPs": 462,
+      "cylinders": 8,
+      "fuel": "Benzin",
+      "bodyType": "Limousine",
+      "color": "Silber",
+      "gearbox": "Automatik",
+      "drive": "Allrad",
+      "location": {
+        "city": "Berlin",
+        "country": "DE"
+      },
+      "specs": {
+        "consumptionL100km": 10.5,
+        "co2Gkm": 241,
+        "acceleration0100Sec": 4,
+        "kind": "illustrative mock assumptions, not verified vehicle specifications"
+      },
+      "image": null,
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v040",
+      "make": "BMW",
+      "model": "M550i",
+      "registrationYear": 2020,
+      "registrationMonth": 1,
+      "mileageKm": 130000,
+      "powerPs": 462,
+      "cylinders": 8,
+      "fuel": "Benzin",
+      "bodyType": "Limousine",
+      "color": "Braun",
+      "gearbox": "Automatik",
+      "drive": "Allrad",
+      "location": {
+        "city": "Ahlen",
+        "country": "DE"
+      },
+      "specs": {
+        "consumptionL100km": 10.5,
+        "co2Gkm": 241,
+        "acceleration0100Sec": 4,
+        "kind": "illustrative mock assumptions, not verified vehicle specifications"
+      },
+      "image": null,
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v041",
+      "make": "BMW",
+      "model": "M550i",
+      "registrationYear": 2017,
+      "registrationMonth": 3,
+      "mileageKm": 150000,
+      "powerPs": 462,
+      "cylinders": 8,
+      "fuel": "Benzin",
+      "bodyType": "Limousine",
+      "color": "Blau",
+      "gearbox": "Automatik",
+      "drive": "Allrad",
+      "location": {
+        "city": "Düsseldorf",
+        "country": "DE"
+      },
+      "specs": {
+        "consumptionL100km": 10.5,
+        "co2Gkm": 241,
+        "acceleration0100Sec": 4,
+        "kind": "illustrative mock assumptions, not verified vehicle specifications"
+      },
+      "image": null,
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v042",
+      "make": "BMW",
+      "model": "M550i",
+      "registrationYear": 2019,
+      "registrationMonth": 5,
+      "mileageKm": 95000,
+      "powerPs": 462,
+      "cylinders": 8,
+      "fuel": "Benzin",
+      "bodyType": "Limousine",
+      "color": "Rot",
+      "gearbox": "Automatik",
+      "drive": "Allrad",
+      "location": {
+        "city": "Köln",
+        "country": "DE"
+      },
+      "specs": {
+        "consumptionL100km": 10.5,
+        "co2Gkm": 241,
+        "acceleration0100Sec": 4,
+        "kind": "illustrative mock assumptions, not verified vehicle specifications"
+      },
+      "image": null,
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v043",
+      "make": "Audi",
+      "model": "S5",
+      "registrationYear": 2017,
+      "registrationMonth": 10,
+      "mileageKm": 28000,
+      "powerPs": 354,
+      "cylinders": 6,
+      "fuel": "Benzin",
+      "bodyType": "Coupé",
+      "color": "Braun",
+      "gearbox": "Automatik",
+      "drive": "Allrad",
+      "location": {
+        "city": "Stuttgart",
+        "country": "DE"
+      },
+      "specs": {
+        "consumptionL100km": 9.1,
+        "co2Gkm": 209,
+        "acceleration0100Sec": 4.7,
+        "kind": "illustrative mock assumptions, not verified vehicle specifications"
+      },
+      "image": null,
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v044",
+      "make": "Audi",
+      "model": "S5",
+      "registrationYear": 2018,
+      "registrationMonth": 12,
+      "mileageKm": 53000,
+      "powerPs": 354,
+      "cylinders": 6,
+      "fuel": "Benzin",
+      "bodyType": "Cabrio",
+      "color": "Blau",
+      "gearbox": "Automatik",
+      "drive": "Allrad",
+      "location": {
+        "city": "Berlin",
+        "country": "DE"
+      },
+      "specs": {
+        "consumptionL100km": 9.1,
+        "co2Gkm": 209,
+        "acceleration0100Sec": 4.7,
+        "kind": "illustrative mock assumptions, not verified vehicle specifications"
+      },
+      "image": null,
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v045",
+      "make": "Audi",
+      "model": "S5",
+      "registrationYear": 2018,
+      "registrationMonth": 2,
+      "mileageKm": 83000,
+      "powerPs": 354,
+      "cylinders": 6,
+      "fuel": "Benzin",
+      "bodyType": "Sportback",
+      "color": "Rot",
+      "gearbox": "Automatik",
+      "drive": "Allrad",
+      "location": {
+        "city": "Ahlen",
+        "country": "DE"
+      },
+      "specs": {
+        "consumptionL100km": 9.1,
+        "co2Gkm": 209,
+        "acceleration0100Sec": 4.7,
+        "kind": "illustrative mock assumptions, not verified vehicle specifications"
+      },
+      "image": null,
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v046",
+      "make": "Audi",
+      "model": "S5",
+      "registrationYear": 2019,
+      "registrationMonth": 4,
+      "mileageKm": 98000,
+      "powerPs": 354,
+      "cylinders": 6,
+      "fuel": "Benzin",
+      "bodyType": "Coupé",
+      "color": "Schwarz",
+      "gearbox": "Automatik",
+      "drive": "Allrad",
+      "location": {
+        "city": "Düsseldorf",
+        "country": "DE"
+      },
+      "specs": {
+        "consumptionL100km": 9.1,
+        "co2Gkm": 209,
+        "acceleration0100Sec": 4.7,
+        "kind": "illustrative mock assumptions, not verified vehicle specifications"
+      },
+      "image": null,
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v047",
+      "make": "Audi",
+      "model": "S5",
+      "registrationYear": 2016,
+      "registrationMonth": 6,
+      "mileageKm": 118000,
+      "powerPs": 354,
+      "cylinders": 6,
+      "fuel": "Benzin",
+      "bodyType": "Cabrio",
+      "color": "Weiß",
+      "gearbox": "Automatik",
+      "drive": "Allrad",
+      "location": {
+        "city": "Köln",
+        "country": "DE"
+      },
+      "specs": {
+        "consumptionL100km": 9.1,
+        "co2Gkm": 209,
+        "acceleration0100Sec": 4.7,
+        "kind": "illustrative mock assumptions, not verified vehicle specifications"
+      },
+      "image": null,
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v048",
+      "make": "Audi",
+      "model": "S5",
+      "registrationYear": 2018,
+      "registrationMonth": 8,
+      "mileageKm": 63000,
+      "powerPs": 354,
+      "cylinders": 6,
+      "fuel": "Benzin",
+      "bodyType": "Sportback",
+      "color": "Grün",
+      "gearbox": "Automatik",
+      "drive": "Allrad",
+      "location": {
+        "city": "Essen",
+        "country": "DE"
+      },
+      "specs": {
+        "consumptionL100km": 9.1,
+        "co2Gkm": 209,
+        "acceleration0100Sec": 4.7,
+        "kind": "illustrative mock assumptions, not verified vehicle specifications"
+      },
+      "image": null,
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v049",
+      "make": "Audi",
+      "model": "S5 TDI",
+      "registrationYear": 2020,
+      "registrationMonth": 1,
+      "mileageKm": 31000,
+      "powerPs": 347,
+      "cylinders": 6,
+      "fuel": "Diesel",
+      "bodyType": "Coupé",
+      "color": "Schwarz",
+      "gearbox": "Automatik",
+      "drive": "Allrad",
+      "location": {
+        "city": "Berlin",
+        "country": "DE"
+      },
+      "specs": {
+        "consumptionL100km": 7.2,
+        "co2Gkm": 190,
+        "acceleration0100Sec": 4.8,
+        "kind": "illustrative mock assumptions, not verified vehicle specifications"
+      },
+      "image": null,
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v050",
+      "make": "Audi",
+      "model": "S5 TDI",
+      "registrationYear": 2021,
+      "registrationMonth": 3,
+      "mileageKm": 56000,
+      "powerPs": 347,
+      "cylinders": 6,
+      "fuel": "Diesel",
+      "bodyType": "Sportback",
+      "color": "Weiß",
+      "gearbox": "Automatik",
+      "drive": "Allrad",
+      "location": {
+        "city": "Ahlen",
+        "country": "DE"
+      },
+      "specs": {
+        "consumptionL100km": 7.2,
+        "co2Gkm": 190,
+        "acceleration0100Sec": 4.8,
+        "kind": "illustrative mock assumptions, not verified vehicle specifications"
+      },
+      "image": null,
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v051",
+      "make": "Audi",
+      "model": "S5 TDI",
+      "registrationYear": 2021,
+      "registrationMonth": 5,
+      "mileageKm": 86000,
+      "powerPs": 347,
+      "cylinders": 6,
+      "fuel": "Diesel",
+      "bodyType": "Coupé",
+      "color": "Grün",
+      "gearbox": "Automatik",
+      "drive": "Allrad",
+      "location": {
+        "city": "Düsseldorf",
+        "country": "DE"
+      },
+      "specs": {
+        "consumptionL100km": 7.2,
+        "co2Gkm": 190,
+        "acceleration0100Sec": 4.8,
+        "kind": "illustrative mock assumptions, not verified vehicle specifications"
+      },
+      "image": null,
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v052",
+      "make": "Audi",
+      "model": "S5 TDI",
+      "registrationYear": 2022,
+      "registrationMonth": 7,
+      "mileageKm": 101000,
+      "powerPs": 347,
+      "cylinders": 6,
+      "fuel": "Diesel",
+      "bodyType": "Sportback",
+      "color": "Grau",
+      "gearbox": "Automatik",
+      "drive": "Allrad",
+      "location": {
+        "city": "Köln",
+        "country": "DE"
+      },
+      "specs": {
+        "consumptionL100km": 7.2,
+        "co2Gkm": 190,
+        "acceleration0100Sec": 4.8,
+        "kind": "illustrative mock assumptions, not verified vehicle specifications"
+      },
+      "image": null,
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v053",
+      "make": "Audi",
+      "model": "S5 TDI",
+      "registrationYear": 2019,
+      "registrationMonth": 9,
+      "mileageKm": 121000,
+      "powerPs": 347,
+      "cylinders": 6,
+      "fuel": "Diesel",
+      "bodyType": "Coupé",
+      "color": "Silber",
+      "gearbox": "Automatik",
+      "drive": "Allrad",
+      "location": {
+        "city": "Essen",
+        "country": "DE"
+      },
+      "specs": {
+        "consumptionL100km": 7.2,
+        "co2Gkm": 190,
+        "acceleration0100Sec": 4.8,
+        "kind": "illustrative mock assumptions, not verified vehicle specifications"
+      },
+      "image": null,
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v054",
+      "make": "Audi",
+      "model": "S5 TDI",
+      "registrationYear": 2021,
+      "registrationMonth": 11,
+      "mileageKm": 66000,
+      "powerPs": 347,
+      "cylinders": 6,
+      "fuel": "Diesel",
+      "bodyType": "Sportback",
+      "color": null,
+      "gearbox": "Automatik",
+      "drive": "Allrad",
+      "location": {
+        "city": "Dortmund",
+        "country": "DE"
+      },
+      "specs": {
+        "consumptionL100km": 7.2,
+        "co2Gkm": 190,
+        "acceleration0100Sec": 4.8,
+        "kind": "illustrative mock assumptions, not verified vehicle specifications"
+      },
+      "image": null,
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v055",
+      "make": "Audi",
+      "model": "S6",
+      "registrationYear": 2017,
+      "registrationMonth": 4,
+      "mileageKm": 40000,
+      "powerPs": 450,
+      "cylinders": 8,
+      "fuel": "Benzin",
+      "bodyType": "Limousine",
+      "color": "Grau",
+      "gearbox": "Automatik",
+      "drive": "Allrad",
+      "location": {
+        "city": "Ahlen",
+        "country": "DE"
+      },
+      "specs": {
+        "consumptionL100km": 10.2,
+        "co2Gkm": 234,
+        "acceleration0100Sec": 4.5,
+        "kind": "illustrative mock assumptions, not verified vehicle specifications"
+      },
+      "image": null,
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v056",
+      "make": "Audi",
+      "model": "S6",
+      "registrationYear": 2018,
+      "registrationMonth": 6,
+      "mileageKm": 65000,
+      "powerPs": 450,
+      "cylinders": 8,
+      "fuel": "Benzin",
+      "bodyType": "Kombi",
+      "color": "Silber",
+      "gearbox": "Automatik",
+      "drive": "Allrad",
+      "location": {
+        "city": "Düsseldorf",
+        "country": "DE"
+      },
+      "specs": {
+        "consumptionL100km": 10.2,
+        "co2Gkm": 234,
+        "acceleration0100Sec": 4.5,
+        "kind": "illustrative mock assumptions, not verified vehicle specifications"
+      },
+      "image": null,
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v057",
+      "make": "Audi",
+      "model": "S6",
+      "registrationYear": 2018,
+      "registrationMonth": 8,
+      "mileageKm": 95000,
+      "powerPs": 450,
+      "cylinders": 8,
+      "fuel": "Benzin",
+      "bodyType": "Limousine",
+      "color": "Braun",
+      "gearbox": "Automatik",
+      "drive": "Allrad",
+      "location": {
+        "city": "Köln",
+        "country": "DE"
+      },
+      "specs": {
+        "consumptionL100km": 10.2,
+        "co2Gkm": 234,
+        "acceleration0100Sec": 4.5,
+        "kind": "illustrative mock assumptions, not verified vehicle specifications"
+      },
+      "image": null,
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v058",
+      "make": "Audi",
+      "model": "S6",
+      "registrationYear": 2019,
+      "registrationMonth": 10,
+      "mileageKm": 110000,
+      "powerPs": 450,
+      "cylinders": 8,
+      "fuel": "Benzin",
+      "bodyType": "Kombi",
+      "color": "Blau",
+      "gearbox": "Automatik",
+      "drive": "Allrad",
+      "location": {
+        "city": "Essen",
+        "country": "DE"
+      },
+      "specs": {
+        "consumptionL100km": 10.2,
+        "co2Gkm": 234,
+        "acceleration0100Sec": 4.5,
+        "kind": "illustrative mock assumptions, not verified vehicle specifications"
+      },
+      "image": null,
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v059",
+      "make": "Audi",
+      "model": "S6",
+      "registrationYear": 2016,
+      "registrationMonth": 12,
+      "mileageKm": 130000,
+      "powerPs": 450,
+      "cylinders": 8,
+      "fuel": "Benzin",
+      "bodyType": "Limousine",
+      "color": "Rot",
+      "gearbox": "Automatik",
+      "drive": "Allrad",
+      "location": {
+        "city": "Dortmund",
+        "country": "DE"
+      },
+      "specs": {
+        "consumptionL100km": 10.2,
+        "co2Gkm": 234,
+        "acceleration0100Sec": 4.5,
+        "kind": "illustrative mock assumptions, not verified vehicle specifications"
+      },
+      "image": null,
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v060",
+      "make": "Audi",
+      "model": "S6",
+      "registrationYear": 2018,
+      "registrationMonth": 2,
+      "mileageKm": 75000,
+      "powerPs": 450,
+      "cylinders": 8,
+      "fuel": "Benzin",
+      "bodyType": "Kombi",
+      "color": "Schwarz",
+      "gearbox": "Automatik",
+      "drive": "Allrad",
+      "location": {
+        "city": "Münster",
+        "country": "DE"
+      },
+      "specs": {
+        "consumptionL100km": 10.2,
+        "co2Gkm": 234,
+        "acceleration0100Sec": 4.5,
+        "kind": "illustrative mock assumptions, not verified vehicle specifications"
+      },
+      "image": null,
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v061",
+      "make": "Audi",
+      "model": "S6 TDI",
+      "registrationYear": 2021,
+      "registrationMonth": 7,
+      "mileageKm": 43000,
+      "powerPs": 349,
+      "cylinders": 6,
+      "fuel": "Diesel",
+      "bodyType": "Limousine",
+      "color": "Blau",
+      "gearbox": "Automatik",
+      "drive": "Allrad",
+      "location": {
+        "city": "Düsseldorf",
+        "country": "DE"
+      },
+      "specs": {
+        "consumptionL100km": 7.6,
+        "co2Gkm": 201,
+        "acceleration0100Sec": 5,
+        "kind": "illustrative mock assumptions, not verified vehicle specifications"
+      },
+      "image": null,
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v062",
+      "make": "Audi",
+      "model": "S6 TDI",
+      "registrationYear": 2022,
+      "registrationMonth": 9,
+      "mileageKm": 68000,
+      "powerPs": 349,
+      "cylinders": 6,
+      "fuel": "Diesel",
+      "bodyType": "Kombi",
+      "color": "Rot",
+      "gearbox": "Automatik",
+      "drive": "Allrad",
+      "location": {
+        "city": "Köln",
+        "country": "DE"
+      },
+      "specs": {
+        "consumptionL100km": 7.6,
+        "co2Gkm": 201,
+        "acceleration0100Sec": 5,
+        "kind": "illustrative mock assumptions, not verified vehicle specifications"
+      },
+      "image": null,
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v063",
+      "make": "Audi",
+      "model": "S6 TDI",
+      "registrationYear": 2022,
+      "registrationMonth": 11,
+      "mileageKm": 98000,
+      "powerPs": 349,
+      "cylinders": 6,
+      "fuel": "Diesel",
+      "bodyType": "Limousine",
+      "color": "Schwarz",
+      "gearbox": "Automatik",
+      "drive": "Allrad",
+      "location": {
+        "city": "Essen",
+        "country": "DE"
+      },
+      "specs": {
+        "consumptionL100km": 7.6,
+        "co2Gkm": 201,
+        "acceleration0100Sec": 5,
+        "kind": "illustrative mock assumptions, not verified vehicle specifications"
+      },
+      "image": null,
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v064",
+      "make": "Audi",
+      "model": "S6 TDI",
+      "registrationYear": 2023,
+      "registrationMonth": 1,
+      "mileageKm": 113000,
+      "powerPs": 349,
+      "cylinders": 6,
+      "fuel": "Diesel",
+      "bodyType": "Kombi",
+      "color": "Weiß",
+      "gearbox": "Automatik",
+      "drive": "Allrad",
+      "location": {
+        "city": "Dortmund",
+        "country": "DE"
+      },
+      "specs": {
+        "consumptionL100km": 7.6,
+        "co2Gkm": 201,
+        "acceleration0100Sec": 5,
+        "kind": "illustrative mock assumptions, not verified vehicle specifications"
+      },
+      "image": null,
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v065",
+      "make": "Audi",
+      "model": "S6 TDI",
+      "registrationYear": 2020,
+      "registrationMonth": 3,
+      "mileageKm": 133000,
+      "powerPs": 349,
+      "cylinders": 6,
+      "fuel": "Diesel",
+      "bodyType": "Limousine",
+      "color": "Grün",
+      "gearbox": "Automatik",
+      "drive": "Allrad",
+      "location": {
+        "city": "Münster",
+        "country": "DE"
+      },
+      "specs": {
+        "consumptionL100km": 7.6,
+        "co2Gkm": 201,
+        "acceleration0100Sec": 5,
+        "kind": "illustrative mock assumptions, not verified vehicle specifications"
+      },
+      "image": null,
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v066",
+      "make": "Audi",
+      "model": "S6 TDI",
+      "registrationYear": 2022,
+      "registrationMonth": 5,
+      "mileageKm": 78000,
+      "powerPs": 349,
+      "cylinders": 6,
+      "fuel": "Diesel",
+      "bodyType": "Kombi",
+      "color": "Grau",
+      "gearbox": "Automatik",
+      "drive": "Allrad",
+      "location": {
+        "city": "Hamburg",
+        "country": "DE"
+      },
+      "specs": {
+        "consumptionL100km": 7.6,
+        "co2Gkm": 201,
+        "acceleration0100Sec": 5,
+        "kind": "illustrative mock assumptions, not verified vehicle specifications"
+      },
+      "image": null,
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v067",
+      "make": "Kia",
+      "model": "Stinger GT",
+      "registrationYear": 2018,
+      "registrationMonth": 10,
+      "mileageKm": 51000,
+      "powerPs": 366,
+      "cylinders": 6,
+      "fuel": "Benzin",
+      "bodyType": "Sportback",
+      "color": "Weiß",
+      "gearbox": "Automatik",
+      "drive": "Allrad",
+      "location": {
+        "city": "Köln",
+        "country": "DE"
+      },
+      "specs": {
+        "consumptionL100km": 10.2,
+        "co2Gkm": 234,
+        "acceleration0100Sec": 4.9,
+        "kind": "illustrative mock assumptions, not verified vehicle specifications"
+      },
+      "image": null,
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v068",
+      "make": "Kia",
+      "model": "Stinger GT",
+      "registrationYear": 2019,
+      "registrationMonth": 12,
+      "mileageKm": 76000,
+      "powerPs": 366,
+      "cylinders": 6,
+      "fuel": "Benzin",
+      "bodyType": "Sportback",
+      "color": "Grün",
+      "gearbox": "Automatik",
+      "drive": "Allrad",
+      "location": {
+        "city": "Essen",
+        "country": "DE"
+      },
+      "specs": {
+        "consumptionL100km": 10.2,
+        "co2Gkm": 234,
+        "acceleration0100Sec": 4.9,
+        "kind": "illustrative mock assumptions, not verified vehicle specifications"
+      },
+      "image": null,
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v069",
+      "make": "Kia",
+      "model": "Stinger GT",
+      "registrationYear": 2019,
+      "registrationMonth": 2,
+      "mileageKm": 106000,
+      "powerPs": 366,
+      "cylinders": 6,
+      "fuel": "Benzin",
+      "bodyType": "Sportback",
+      "color": "Grau",
+      "gearbox": "Automatik",
+      "drive": "Allrad",
+      "location": {
+        "city": "Dortmund",
+        "country": "DE"
+      },
+      "specs": {
+        "consumptionL100km": 10.2,
+        "co2Gkm": 234,
+        "acceleration0100Sec": 4.9,
+        "kind": "illustrative mock assumptions, not verified vehicle specifications"
+      },
+      "image": null,
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v070",
+      "make": "Kia",
+      "model": "Stinger GT",
+      "registrationYear": 2020,
+      "registrationMonth": 4,
+      "mileageKm": 121000,
+      "powerPs": 366,
+      "cylinders": 6,
+      "fuel": "Benzin",
+      "bodyType": "Sportback",
+      "color": "Silber",
+      "gearbox": "Automatik",
+      "drive": "Allrad",
+      "location": {
+        "city": "Münster",
+        "country": "DE"
+      },
+      "specs": {
+        "consumptionL100km": 10.2,
+        "co2Gkm": 234,
+        "acceleration0100Sec": 4.9,
+        "kind": "illustrative mock assumptions, not verified vehicle specifications"
+      },
+      "image": null,
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v071",
+      "make": "Kia",
+      "model": "Stinger GT",
+      "registrationYear": 2017,
+      "registrationMonth": 6,
+      "mileageKm": 141000,
+      "powerPs": 366,
+      "cylinders": 6,
+      "fuel": "Benzin",
+      "bodyType": "Sportback",
+      "color": "Braun",
+      "gearbox": "Automatik",
+      "drive": "Allrad",
+      "location": {
+        "city": "Hamburg",
+        "country": "DE"
+      },
+      "specs": {
+        "consumptionL100km": 10.2,
+        "co2Gkm": 234,
+        "acceleration0100Sec": 4.9,
+        "kind": "illustrative mock assumptions, not verified vehicle specifications"
+      },
+      "image": null,
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v072",
+      "make": "Kia",
+      "model": "Stinger GT",
+      "registrationYear": 2019,
+      "registrationMonth": 8,
+      "mileageKm": 86000,
+      "powerPs": 366,
+      "cylinders": 6,
+      "fuel": "Benzin",
+      "bodyType": "Sportback",
+      "color": "Blau",
+      "gearbox": "Automatik",
+      "drive": "Allrad",
+      "location": {
+        "city": "Frankfurt",
+        "country": "DE"
+      },
+      "specs": {
+        "consumptionL100km": 10.2,
+        "co2Gkm": 234,
+        "acceleration0100Sec": 4.9,
+        "kind": "illustrative mock assumptions, not verified vehicle specifications"
+      },
+      "image": null,
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v073",
+      "make": "Lexus",
+      "model": "RC F",
+      "registrationYear": 2017,
+      "registrationMonth": 1,
+      "mileageKm": 40000,
+      "powerPs": 477,
+      "cylinders": 8,
+      "fuel": "Benzin",
+      "bodyType": "Coupé",
+      "color": "Silber",
+      "gearbox": "Automatik",
+      "drive": "Hinterrad",
+      "location": {
+        "city": "Essen",
+        "country": "DE"
+      },
+      "specs": {
+        "consumptionL100km": 11.1,
+        "co2Gkm": 255,
+        "acceleration0100Sec": 4.5,
+        "kind": "illustrative mock assumptions, not verified vehicle specifications"
+      },
+      "image": null,
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v074",
+      "make": "Lexus",
+      "model": "RC F",
+      "registrationYear": 2018,
+      "registrationMonth": 3,
+      "mileageKm": 65000,
+      "powerPs": 477,
+      "cylinders": 8,
+      "fuel": "Benzin",
+      "bodyType": "Coupé",
+      "color": "Braun",
+      "gearbox": "Automatik",
+      "drive": "Hinterrad",
+      "location": {
+        "city": "Dortmund",
+        "country": "DE"
+      },
+      "specs": {
+        "consumptionL100km": 11.1,
+        "co2Gkm": 255,
+        "acceleration0100Sec": 4.5,
+        "kind": "illustrative mock assumptions, not verified vehicle specifications"
+      },
+      "image": null,
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v075",
+      "make": "Lexus",
+      "model": "RC F",
+      "registrationYear": 2018,
+      "registrationMonth": 5,
+      "mileageKm": 95000,
+      "powerPs": 477,
+      "cylinders": 8,
+      "fuel": "Benzin",
+      "bodyType": "Coupé",
+      "color": "Blau",
+      "gearbox": "Automatik",
+      "drive": "Hinterrad",
+      "location": {
+        "city": "Münster",
+        "country": "DE"
+      },
+      "specs": {
+        "consumptionL100km": 11.1,
+        "co2Gkm": 255,
+        "acceleration0100Sec": 4.5,
+        "kind": "illustrative mock assumptions, not verified vehicle specifications"
+      },
+      "image": null,
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v076",
+      "make": "Lexus",
+      "model": "RC F",
+      "registrationYear": 2019,
+      "registrationMonth": 7,
+      "mileageKm": 110000,
+      "powerPs": 477,
+      "cylinders": 8,
+      "fuel": "Benzin",
+      "bodyType": "Coupé",
+      "color": "Rot",
+      "gearbox": "Automatik",
+      "drive": "Hinterrad",
+      "location": {
+        "city": "Hamburg",
+        "country": "DE"
+      },
+      "specs": {
+        "consumptionL100km": 11.1,
+        "co2Gkm": 255,
+        "acceleration0100Sec": 4.5,
+        "kind": "illustrative mock assumptions, not verified vehicle specifications"
+      },
+      "image": null,
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v077",
+      "make": "Lexus",
+      "model": "RC F",
+      "registrationYear": 2016,
+      "registrationMonth": 9,
+      "mileageKm": 130000,
+      "powerPs": 477,
+      "cylinders": 8,
+      "fuel": "Benzin",
+      "bodyType": "Coupé",
+      "color": "Schwarz",
+      "gearbox": "Automatik",
+      "drive": "Hinterrad",
+      "location": {
+        "city": "Frankfurt",
+        "country": "DE"
+      },
+      "specs": {
+        "consumptionL100km": 11.1,
+        "co2Gkm": 255,
+        "acceleration0100Sec": 4.5,
+        "kind": "illustrative mock assumptions, not verified vehicle specifications"
+      },
+      "image": null,
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v078",
+      "make": "Lexus",
+      "model": "RC F",
+      "registrationYear": 2018,
+      "registrationMonth": 11,
+      "mileageKm": 75000,
+      "powerPs": 477,
+      "cylinders": 8,
+      "fuel": "Benzin",
+      "bodyType": "Coupé",
+      "color": null,
+      "gearbox": "Automatik",
+      "drive": "Hinterrad",
+      "location": {
+        "city": "Stuttgart",
+        "country": "DE"
+      },
+      "specs": {
+        "consumptionL100km": 11.1,
+        "co2Gkm": 255,
+        "acceleration0100Sec": 4.5,
+        "kind": "illustrative mock assumptions, not verified vehicle specifications"
+      },
+      "image": null,
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v079",
+      "make": "BMW",
+      "model": "330i",
+      "registrationYear": 2019,
+      "registrationMonth": 4,
+      "mileageKm": 43000,
+      "powerPs": 258,
+      "cylinders": 4,
+      "fuel": "Benzin",
+      "bodyType": "Limousine",
+      "color": "Rot",
+      "gearbox": "Automatik",
+      "drive": "Front",
+      "location": {
+        "city": "Dortmund",
+        "country": "DE"
+      },
+      "specs": {
+        "consumptionL100km": 7.1,
+        "co2Gkm": 163,
+        "acceleration0100Sec": 5.8,
+        "kind": "illustrative mock assumptions, not verified vehicle specifications"
+      },
+      "image": null,
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v080",
+      "make": "BMW",
+      "model": "330i",
+      "registrationYear": 2020,
+      "registrationMonth": 6,
+      "mileageKm": 68000,
+      "powerPs": 258,
+      "cylinders": 4,
+      "fuel": "Benzin",
+      "bodyType": "Kombi",
+      "color": "Schwarz",
+      "gearbox": "Automatik",
+      "drive": "Front",
+      "location": {
+        "city": "Münster",
+        "country": "DE"
+      },
+      "specs": {
+        "consumptionL100km": 7.1,
+        "co2Gkm": 163,
+        "acceleration0100Sec": 5.8,
+        "kind": "illustrative mock assumptions, not verified vehicle specifications"
+      },
+      "image": null,
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v081",
+      "make": "BMW",
+      "model": "330i",
+      "registrationYear": 2020,
+      "registrationMonth": 8,
+      "mileageKm": 98000,
+      "powerPs": 258,
+      "cylinders": 4,
+      "fuel": "Benzin",
+      "bodyType": "Limousine",
+      "color": "Weiß",
+      "gearbox": "Automatik",
+      "drive": "Front",
+      "location": {
+        "city": "Hamburg",
+        "country": "DE"
+      },
+      "specs": {
+        "consumptionL100km": 7.1,
+        "co2Gkm": 163,
+        "acceleration0100Sec": 5.8,
+        "kind": "illustrative mock assumptions, not verified vehicle specifications"
+      },
+      "image": null,
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v082",
+      "make": "Škoda",
+      "model": "Octavia",
+      "registrationYear": 2020,
+      "registrationMonth": 7,
+      "mileageKm": 46000,
+      "powerPs": 150,
+      "cylinders": 4,
+      "fuel": "Benzin",
+      "bodyType": "Kombi",
+      "color": "Grün",
+      "gearbox": "Automatik",
+      "drive": "Front",
+      "location": {
+        "city": "Münster",
+        "country": "DE"
+      },
+      "specs": {
+        "consumptionL100km": 6.3,
+        "co2Gkm": 145,
+        "acceleration0100Sec": 8.5,
+        "kind": "illustrative mock assumptions, not verified vehicle specifications"
+      },
+      "image": null,
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v083",
+      "make": "Škoda",
+      "model": "Octavia",
+      "registrationYear": 2021,
+      "registrationMonth": 9,
+      "mileageKm": 71000,
+      "powerPs": 150,
+      "cylinders": 4,
+      "fuel": "Benzin",
+      "bodyType": "Limousine",
+      "color": "Grau",
+      "gearbox": "Automatik",
+      "drive": "Front",
+      "location": {
+        "city": "Hamburg",
+        "country": "DE"
+      },
+      "specs": {
+        "consumptionL100km": 6.3,
+        "co2Gkm": 145,
+        "acceleration0100Sec": 8.5,
+        "kind": "illustrative mock assumptions, not verified vehicle specifications"
+      },
+      "image": null,
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v084",
+      "make": "Škoda",
+      "model": "Octavia",
+      "registrationYear": 2021,
+      "registrationMonth": 11,
+      "mileageKm": 101000,
+      "powerPs": 150,
+      "cylinders": 4,
+      "fuel": "Benzin",
+      "bodyType": "Kombi",
+      "color": "Silber",
+      "gearbox": "Automatik",
+      "drive": "Front",
+      "location": {
+        "city": "Frankfurt",
+        "country": "DE"
+      },
+      "specs": {
+        "consumptionL100km": 6.3,
+        "co2Gkm": 145,
+        "acceleration0100Sec": 8.5,
+        "kind": "illustrative mock assumptions, not verified vehicle specifications"
+      },
+      "image": null,
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v085",
+      "make": "Volkswagen",
+      "model": "Golf",
+      "registrationYear": 2020,
+      "registrationMonth": 10,
+      "mileageKm": 40000,
+      "powerPs": 150,
+      "cylinders": 4,
+      "fuel": "Benzin",
+      "bodyType": "Kompakt",
+      "color": "Braun",
+      "gearbox": "Automatik",
+      "drive": "Front",
+      "location": {
+        "city": "Hamburg",
+        "country": "DE"
+      },
+      "specs": {
+        "consumptionL100km": 6,
+        "co2Gkm": 138,
+        "acceleration0100Sec": 8.5,
+        "kind": "illustrative mock assumptions, not verified vehicle specifications"
+      },
+      "image": null,
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v086",
+      "make": "Volkswagen",
+      "model": "Golf",
+      "registrationYear": 2021,
+      "registrationMonth": 12,
+      "mileageKm": 65000,
+      "powerPs": 150,
+      "cylinders": 4,
+      "fuel": "Benzin",
+      "bodyType": "Kompakt",
+      "color": "Blau",
+      "gearbox": "Automatik",
+      "drive": "Front",
+      "location": {
+        "city": "Frankfurt",
+        "country": "DE"
+      },
+      "specs": {
+        "consumptionL100km": 6,
+        "co2Gkm": 138,
+        "acceleration0100Sec": 8.5,
+        "kind": "illustrative mock assumptions, not verified vehicle specifications"
+      },
+      "image": null,
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v087",
+      "make": "Volkswagen",
+      "model": "Golf",
+      "registrationYear": 2021,
+      "registrationMonth": 2,
+      "mileageKm": 95000,
+      "powerPs": 150,
+      "cylinders": 4,
+      "fuel": "Benzin",
+      "bodyType": "Kompakt",
+      "color": "Rot",
+      "gearbox": "Automatik",
+      "drive": "Front",
+      "location": {
+        "city": "Stuttgart",
+        "country": "DE"
+      },
+      "specs": {
+        "consumptionL100km": 6,
+        "co2Gkm": 138,
+        "acceleration0100Sec": 8.5,
+        "kind": "illustrative mock assumptions, not verified vehicle specifications"
+      },
+      "image": null,
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v088",
+      "make": "Mercedes-Benz",
+      "model": "C 200",
+      "registrationYear": 2018,
+      "registrationMonth": 1,
+      "mileageKm": 43000,
+      "powerPs": 184,
+      "cylinders": 4,
+      "fuel": "Benzin",
+      "bodyType": "Limousine",
+      "color": "Schwarz",
+      "gearbox": "Automatik",
+      "drive": "Front",
+      "location": {
+        "city": "Frankfurt",
+        "country": "DE"
+      },
+      "specs": {
+        "consumptionL100km": 7,
+        "co2Gkm": 161,
+        "acceleration0100Sec": 7.7,
+        "kind": "illustrative mock assumptions, not verified vehicle specifications"
+      },
+      "image": null,
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v089",
+      "make": "Mercedes-Benz",
+      "model": "C 200",
+      "registrationYear": 2019,
+      "registrationMonth": 3,
+      "mileageKm": 68000,
+      "powerPs": 184,
+      "cylinders": 4,
+      "fuel": "Benzin",
+      "bodyType": "Coupé",
+      "color": "Weiß",
+      "gearbox": "Automatik",
+      "drive": "Front",
+      "location": {
+        "city": "Stuttgart",
+        "country": "DE"
+      },
+      "specs": {
+        "consumptionL100km": 7,
+        "co2Gkm": 161,
+        "acceleration0100Sec": 7.7,
+        "kind": "illustrative mock assumptions, not verified vehicle specifications"
+      },
+      "image": null,
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v090",
+      "make": "Mercedes-Benz",
+      "model": "C 200",
+      "registrationYear": 2019,
+      "registrationMonth": 5,
+      "mileageKm": 98000,
+      "powerPs": 184,
+      "cylinders": 4,
+      "fuel": "Benzin",
+      "bodyType": "Limousine",
+      "color": "Grün",
+      "gearbox": "Automatik",
+      "drive": "Front",
+      "location": {
+        "city": "Berlin",
+        "country": "DE"
+      },
+      "specs": {
+        "consumptionL100km": 7,
+        "co2Gkm": 161,
+        "acceleration0100Sec": 7.7,
+        "kind": "illustrative mock assumptions, not verified vehicle specifications"
+      },
+      "image": null,
+      "isSynthetic": true
+    }
+  ],
+  "listings": [
+    {
+      "id": "demo-v001-l1",
+      "vehicleId": "demo-v001",
+      "source": "mobilede",
+      "priceEur": 25900,
+      "sellerType": "private",
+      "originalUrl": "#",
+      "status": "active",
+      "firstSeenAt": "2026-11-20T12:00:00+01:00",
+      "priceHistory": [
+        {
+          "at": "2026-11-20T12:00:00+01:00",
+          "priceEur": 25900
+        }
+      ],
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v001-l2",
+      "vehicleId": "demo-v001",
+      "source": "autoscout24",
+      "priceEur": 26400,
+      "sellerType": "dealer",
+      "originalUrl": "#",
+      "status": "active",
+      "firstSeenAt": "2026-11-20T12:00:00+01:00",
+      "priceHistory": [
+        {
+          "at": "2026-11-20T12:00:00+01:00",
+          "priceEur": 26400
+        }
+      ],
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v002-l1",
+      "vehicleId": "demo-v002",
+      "source": "autoscout24",
+      "priceEur": 29400,
+      "sellerType": "dealer",
+      "originalUrl": "#",
+      "status": "active",
+      "firstSeenAt": "2026-11-20T12:00:00+01:00",
+      "priceHistory": [
+        {
+          "at": "2026-11-20T12:00:00+01:00",
+          "priceEur": 30400
+        },
+        {
+          "at": "2026-11-24T08:00:00+01:00",
+          "priceEur": 29400
+        }
+      ],
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v003-l1",
+      "vehicleId": "demo-v003",
+      "source": "kleinanzeigen",
+      "priceEur": 33900,
+      "sellerType": "dealer",
+      "originalUrl": "#",
+      "status": "active",
+      "firstSeenAt": "2026-11-24T08:00:00+01:00",
+      "priceHistory": [
+        {
+          "at": "2026-11-24T08:00:00+01:00",
+          "priceEur": 33900
+        }
+      ],
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v004-l1",
+      "vehicleId": "demo-v004",
+      "source": "mobilede",
+      "priceEur": 38400,
+      "sellerType": "dealer",
+      "originalUrl": "#",
+      "status": "active",
+      "firstSeenAt": "2026-11-20T12:00:00+01:00",
+      "priceHistory": [
+        {
+          "at": "2026-11-20T12:00:00+01:00",
+          "priceEur": 38400
+        }
+      ],
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v004-l2",
+      "vehicleId": "demo-v004",
+      "source": "autoscout24",
+      "priceEur": 38900,
+      "sellerType": "private",
+      "originalUrl": "#",
+      "status": "active",
+      "firstSeenAt": "2026-11-20T12:00:00+01:00",
+      "priceHistory": [
+        {
+          "at": "2026-11-20T12:00:00+01:00",
+          "priceEur": 38900
+        }
+      ],
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v005-l1",
+      "vehicleId": "demo-v005",
+      "source": "autoscout24",
+      "priceEur": 22900,
+      "sellerType": "private",
+      "originalUrl": "#",
+      "status": "active",
+      "firstSeenAt": "2026-11-20T12:00:00+01:00",
+      "priceHistory": [
+        {
+          "at": "2026-11-20T12:00:00+01:00",
+          "priceEur": 22900
+        }
+      ],
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v006-l1",
+      "vehicleId": "demo-v006",
+      "source": "kleinanzeigen",
+      "priceEur": 41900,
+      "sellerType": "dealer",
+      "originalUrl": "#",
+      "status": "active",
+      "firstSeenAt": "2026-11-20T12:00:00+01:00",
+      "priceHistory": [
+        {
+          "at": "2026-11-20T12:00:00+01:00",
+          "priceEur": 41900
+        }
+      ],
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v007-l1",
+      "vehicleId": "demo-v007",
+      "source": "autoscout24",
+      "priceEur": 35900,
+      "sellerType": "dealer",
+      "originalUrl": "#",
+      "status": "active",
+      "firstSeenAt": "2026-11-20T12:00:00+01:00",
+      "priceHistory": [
+        {
+          "at": "2026-11-20T12:00:00+01:00",
+          "priceEur": 35900
+        }
+      ],
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v007-l2",
+      "vehicleId": "demo-v007",
+      "source": "kleinanzeigen",
+      "priceEur": 36400,
+      "sellerType": "dealer",
+      "originalUrl": "#",
+      "status": "active",
+      "firstSeenAt": "2026-11-20T12:00:00+01:00",
+      "priceHistory": [
+        {
+          "at": "2026-11-20T12:00:00+01:00",
+          "priceEur": 36400
+        }
+      ],
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v008-l1",
+      "vehicleId": "demo-v008",
+      "source": "kleinanzeigen",
+      "priceEur": 39400,
+      "sellerType": "dealer",
+      "originalUrl": "#",
+      "status": "active",
+      "firstSeenAt": "2026-11-20T12:00:00+01:00",
+      "priceHistory": [
+        {
+          "at": "2026-11-20T12:00:00+01:00",
+          "priceEur": 40400
+        },
+        {
+          "at": "2026-11-24T08:00:00+01:00",
+          "priceEur": 39400
+        }
+      ],
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v009-l1",
+      "vehicleId": "demo-v009",
+      "source": "mobilede",
+      "priceEur": 43900,
+      "sellerType": "dealer",
+      "originalUrl": "#",
+      "status": "active",
+      "firstSeenAt": "2026-11-24T08:00:00+01:00",
+      "priceHistory": [
+        {
+          "at": "2026-11-24T08:00:00+01:00",
+          "priceEur": 43900
+        }
+      ],
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v010-l1",
+      "vehicleId": "demo-v010",
+      "source": "autoscout24",
+      "priceEur": 48400,
+      "sellerType": "private",
+      "originalUrl": "#",
+      "status": "active",
+      "firstSeenAt": "2026-11-20T12:00:00+01:00",
+      "priceHistory": [
+        {
+          "at": "2026-11-20T12:00:00+01:00",
+          "priceEur": 48400
+        }
+      ],
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v010-l2",
+      "vehicleId": "demo-v010",
+      "source": "kleinanzeigen",
+      "priceEur": 48900,
+      "sellerType": "dealer",
+      "originalUrl": "#",
+      "status": "active",
+      "firstSeenAt": "2026-11-20T12:00:00+01:00",
+      "priceHistory": [
+        {
+          "at": "2026-11-20T12:00:00+01:00",
+          "priceEur": 48900
+        }
+      ],
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v011-l1",
+      "vehicleId": "demo-v011",
+      "source": "kleinanzeigen",
+      "priceEur": 32900,
+      "sellerType": "dealer",
+      "originalUrl": "#",
+      "status": "active",
+      "firstSeenAt": "2026-11-20T12:00:00+01:00",
+      "priceHistory": [
+        {
+          "at": "2026-11-20T12:00:00+01:00",
+          "priceEur": 32900
+        }
+      ],
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v012-l1",
+      "vehicleId": "demo-v012",
+      "source": "mobilede",
+      "priceEur": 51900,
+      "sellerType": "dealer",
+      "originalUrl": "#",
+      "status": "active",
+      "firstSeenAt": "2026-11-20T12:00:00+01:00",
+      "priceHistory": [
+        {
+          "at": "2026-11-20T12:00:00+01:00",
+          "priceEur": 51900
+        }
+      ],
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v013-l1",
+      "vehicleId": "demo-v013",
+      "source": "kleinanzeigen",
+      "priceEur": 15900,
+      "sellerType": "dealer",
+      "originalUrl": "#",
+      "status": "active",
+      "firstSeenAt": "2026-11-20T12:00:00+01:00",
+      "priceHistory": [
+        {
+          "at": "2026-11-20T12:00:00+01:00",
+          "priceEur": 15900
+        }
+      ],
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v013-l2",
+      "vehicleId": "demo-v013",
+      "source": "mobilede",
+      "priceEur": 16400,
+      "sellerType": "dealer",
+      "originalUrl": "#",
+      "status": "active",
+      "firstSeenAt": "2026-11-20T12:00:00+01:00",
+      "priceHistory": [
+        {
+          "at": "2026-11-20T12:00:00+01:00",
+          "priceEur": 16400
+        }
+      ],
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v014-l1",
+      "vehicleId": "demo-v014",
+      "source": "mobilede",
+      "priceEur": 19400,
+      "sellerType": "dealer",
+      "originalUrl": "#",
+      "status": "active",
+      "firstSeenAt": "2026-11-20T12:00:00+01:00",
+      "priceHistory": [
+        {
+          "at": "2026-11-20T12:00:00+01:00",
+          "priceEur": 20400
+        },
+        {
+          "at": "2026-11-24T08:00:00+01:00",
+          "priceEur": 19400
+        }
+      ],
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v015-l1",
+      "vehicleId": "demo-v015",
+      "source": "autoscout24",
+      "priceEur": 23900,
+      "sellerType": "private",
+      "originalUrl": "#",
+      "status": "active",
+      "firstSeenAt": "2026-11-24T08:00:00+01:00",
+      "priceHistory": [
+        {
+          "at": "2026-11-24T08:00:00+01:00",
+          "priceEur": 23900
+        }
+      ],
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v016-l1",
+      "vehicleId": "demo-v016",
+      "source": "kleinanzeigen",
+      "priceEur": 28400,
+      "sellerType": "dealer",
+      "originalUrl": "#",
+      "status": "active",
+      "firstSeenAt": "2026-11-20T12:00:00+01:00",
+      "priceHistory": [
+        {
+          "at": "2026-11-20T12:00:00+01:00",
+          "priceEur": 28400
+        }
+      ],
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v016-l2",
+      "vehicleId": "demo-v016",
+      "source": "mobilede",
+      "priceEur": 28900,
+      "sellerType": "dealer",
+      "originalUrl": "#",
+      "status": "active",
+      "firstSeenAt": "2026-11-20T12:00:00+01:00",
+      "priceHistory": [
+        {
+          "at": "2026-11-20T12:00:00+01:00",
+          "priceEur": 28900
+        }
+      ],
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v017-l1",
+      "vehicleId": "demo-v017",
+      "source": "mobilede",
+      "priceEur": 12900,
+      "sellerType": "dealer",
+      "originalUrl": "#",
+      "status": "active",
+      "firstSeenAt": "2026-11-20T12:00:00+01:00",
+      "priceHistory": [
+        {
+          "at": "2026-11-20T12:00:00+01:00",
+          "priceEur": 12900
+        }
+      ],
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v018-l1",
+      "vehicleId": "demo-v018",
+      "source": "autoscout24",
+      "priceEur": 31900,
+      "sellerType": "dealer",
+      "originalUrl": "#",
+      "status": "active",
+      "firstSeenAt": "2026-11-20T12:00:00+01:00",
+      "priceHistory": [
+        {
+          "at": "2026-11-20T12:00:00+01:00",
+          "priceEur": 31900
+        }
+      ],
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v019-l1",
+      "vehicleId": "demo-v019",
+      "source": "mobilede",
+      "priceEur": 32900,
+      "sellerType": "dealer",
+      "originalUrl": "#",
+      "status": "active",
+      "firstSeenAt": "2026-11-20T12:00:00+01:00",
+      "priceHistory": [
+        {
+          "at": "2026-11-20T12:00:00+01:00",
+          "priceEur": 32900
+        }
+      ],
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v019-l2",
+      "vehicleId": "demo-v019",
+      "source": "autoscout24",
+      "priceEur": 33400,
+      "sellerType": "private",
+      "originalUrl": "#",
+      "status": "active",
+      "firstSeenAt": "2026-11-20T12:00:00+01:00",
+      "priceHistory": [
+        {
+          "at": "2026-11-20T12:00:00+01:00",
+          "priceEur": 33400
+        }
+      ],
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v020-l1",
+      "vehicleId": "demo-v020",
+      "source": "autoscout24",
+      "priceEur": 36400,
+      "sellerType": "private",
+      "originalUrl": "#",
+      "status": "active",
+      "firstSeenAt": "2026-11-20T12:00:00+01:00",
+      "priceHistory": [
+        {
+          "at": "2026-11-20T12:00:00+01:00",
+          "priceEur": 37400
+        },
+        {
+          "at": "2026-11-24T08:00:00+01:00",
+          "priceEur": 36400
+        }
+      ],
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v021-l1",
+      "vehicleId": "demo-v021",
+      "source": "kleinanzeigen",
+      "priceEur": 40900,
+      "sellerType": "dealer",
+      "originalUrl": "#",
+      "status": "active",
+      "firstSeenAt": "2026-11-24T08:00:00+01:00",
+      "priceHistory": [
+        {
+          "at": "2026-11-24T08:00:00+01:00",
+          "priceEur": 40900
+        }
+      ],
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v022-l1",
+      "vehicleId": "demo-v022",
+      "source": "mobilede",
+      "priceEur": 45400,
+      "sellerType": "dealer",
+      "originalUrl": "#",
+      "status": "active",
+      "firstSeenAt": "2026-11-20T12:00:00+01:00",
+      "priceHistory": [
+        {
+          "at": "2026-11-20T12:00:00+01:00",
+          "priceEur": 45400
+        }
+      ],
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v022-l2",
+      "vehicleId": "demo-v022",
+      "source": "autoscout24",
+      "priceEur": 45900,
+      "sellerType": "dealer",
+      "originalUrl": "#",
+      "status": "active",
+      "firstSeenAt": "2026-11-20T12:00:00+01:00",
+      "priceHistory": [
+        {
+          "at": "2026-11-20T12:00:00+01:00",
+          "priceEur": 45900
+        }
+      ],
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v023-l1",
+      "vehicleId": "demo-v023",
+      "source": "autoscout24",
+      "priceEur": 29900,
+      "sellerType": "dealer",
+      "originalUrl": "#",
+      "status": "active",
+      "firstSeenAt": "2026-11-20T12:00:00+01:00",
+      "priceHistory": [
+        {
+          "at": "2026-11-20T12:00:00+01:00",
+          "priceEur": 29900
+        }
+      ],
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v024-l1",
+      "vehicleId": "demo-v024",
+      "source": "kleinanzeigen",
+      "priceEur": 48900,
+      "sellerType": "private",
+      "originalUrl": "#",
+      "status": "active",
+      "firstSeenAt": "2026-11-20T12:00:00+01:00",
+      "priceHistory": [
+        {
+          "at": "2026-11-20T12:00:00+01:00",
+          "priceEur": 48900
+        }
+      ],
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v025-l1",
+      "vehicleId": "demo-v025",
+      "source": "autoscout24",
+      "priceEur": 34900,
+      "sellerType": "private",
+      "originalUrl": "#",
+      "status": "active",
+      "firstSeenAt": "2026-11-20T12:00:00+01:00",
+      "priceHistory": [
+        {
+          "at": "2026-11-20T12:00:00+01:00",
+          "priceEur": 34900
+        }
+      ],
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v025-l2",
+      "vehicleId": "demo-v025",
+      "source": "kleinanzeigen",
+      "priceEur": 35400,
+      "sellerType": "dealer",
+      "originalUrl": "#",
+      "status": "active",
+      "firstSeenAt": "2026-11-20T12:00:00+01:00",
+      "priceHistory": [
+        {
+          "at": "2026-11-20T12:00:00+01:00",
+          "priceEur": 35400
+        }
+      ],
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v026-l1",
+      "vehicleId": "demo-v026",
+      "source": "kleinanzeigen",
+      "priceEur": 38400,
+      "sellerType": "dealer",
+      "originalUrl": "#",
+      "status": "active",
+      "firstSeenAt": "2026-11-20T12:00:00+01:00",
+      "priceHistory": [
+        {
+          "at": "2026-11-20T12:00:00+01:00",
+          "priceEur": 39400
+        },
+        {
+          "at": "2026-11-24T08:00:00+01:00",
+          "priceEur": 38400
+        }
+      ],
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v027-l1",
+      "vehicleId": "demo-v027",
+      "source": "mobilede",
+      "priceEur": 42900,
+      "sellerType": "dealer",
+      "originalUrl": "#",
+      "status": "active",
+      "firstSeenAt": "2026-11-24T08:00:00+01:00",
+      "priceHistory": [
+        {
+          "at": "2026-11-24T08:00:00+01:00",
+          "priceEur": 42900
+        }
+      ],
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v028-l1",
+      "vehicleId": "demo-v028",
+      "source": "autoscout24",
+      "priceEur": 47400,
+      "sellerType": "dealer",
+      "originalUrl": "#",
+      "status": "active",
+      "firstSeenAt": "2026-11-20T12:00:00+01:00",
+      "priceHistory": [
+        {
+          "at": "2026-11-20T12:00:00+01:00",
+          "priceEur": 47400
+        }
+      ],
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v028-l2",
+      "vehicleId": "demo-v028",
+      "source": "kleinanzeigen",
+      "priceEur": 47900,
+      "sellerType": "private",
+      "originalUrl": "#",
+      "status": "active",
+      "firstSeenAt": "2026-11-20T12:00:00+01:00",
+      "priceHistory": [
+        {
+          "at": "2026-11-20T12:00:00+01:00",
+          "priceEur": 47900
+        }
+      ],
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v029-l1",
+      "vehicleId": "demo-v029",
+      "source": "kleinanzeigen",
+      "priceEur": 31900,
+      "sellerType": "private",
+      "originalUrl": "#",
+      "status": "active",
+      "firstSeenAt": "2026-11-20T12:00:00+01:00",
+      "priceHistory": [
+        {
+          "at": "2026-11-20T12:00:00+01:00",
+          "priceEur": 31900
+        }
+      ],
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v030-l1",
+      "vehicleId": "demo-v030",
+      "source": "mobilede",
+      "priceEur": 50900,
+      "sellerType": "dealer",
+      "originalUrl": "#",
+      "status": "active",
+      "firstSeenAt": "2026-11-20T12:00:00+01:00",
+      "priceHistory": [
+        {
+          "at": "2026-11-20T12:00:00+01:00",
+          "priceEur": 50900
+        }
+      ],
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v031-l1",
+      "vehicleId": "demo-v031",
+      "source": "kleinanzeigen",
+      "priceEur": 37400,
+      "sellerType": "dealer",
+      "originalUrl": "#",
+      "status": "active",
+      "firstSeenAt": "2026-11-20T12:00:00+01:00",
+      "priceHistory": [
+        {
+          "at": "2026-11-20T12:00:00+01:00",
+          "priceEur": 37400
+        }
+      ],
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v031-l2",
+      "vehicleId": "demo-v031",
+      "source": "mobilede",
+      "priceEur": 37900,
+      "sellerType": "dealer",
+      "originalUrl": "#",
+      "status": "active",
+      "firstSeenAt": "2026-11-20T12:00:00+01:00",
+      "priceHistory": [
+        {
+          "at": "2026-11-20T12:00:00+01:00",
+          "priceEur": 37900
+        }
+      ],
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v032-l1",
+      "vehicleId": "demo-v032",
+      "source": "mobilede",
+      "priceEur": 40900,
+      "sellerType": "dealer",
+      "originalUrl": "#",
+      "status": "active",
+      "firstSeenAt": "2026-11-20T12:00:00+01:00",
+      "priceHistory": [
+        {
+          "at": "2026-11-20T12:00:00+01:00",
+          "priceEur": 41900
+        },
+        {
+          "at": "2026-11-24T08:00:00+01:00",
+          "priceEur": 40900
+        }
+      ],
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v033-l1",
+      "vehicleId": "demo-v033",
+      "source": "autoscout24",
+      "priceEur": 45400,
+      "sellerType": "dealer",
+      "originalUrl": "#",
+      "status": "active",
+      "firstSeenAt": "2026-11-24T08:00:00+01:00",
+      "priceHistory": [
+        {
+          "at": "2026-11-24T08:00:00+01:00",
+          "priceEur": 45400
+        }
+      ],
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v034-l1",
+      "vehicleId": "demo-v034",
+      "source": "kleinanzeigen",
+      "priceEur": 49900,
+      "sellerType": "private",
+      "originalUrl": "#",
+      "status": "active",
+      "firstSeenAt": "2026-11-20T12:00:00+01:00",
+      "priceHistory": [
+        {
+          "at": "2026-11-20T12:00:00+01:00",
+          "priceEur": 49900
+        }
+      ],
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v034-l2",
+      "vehicleId": "demo-v034",
+      "source": "mobilede",
+      "priceEur": 50400,
+      "sellerType": "dealer",
+      "originalUrl": "#",
+      "status": "active",
+      "firstSeenAt": "2026-11-20T12:00:00+01:00",
+      "priceHistory": [
+        {
+          "at": "2026-11-20T12:00:00+01:00",
+          "priceEur": 50400
+        }
+      ],
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v035-l1",
+      "vehicleId": "demo-v035",
+      "source": "mobilede",
+      "priceEur": 34400,
+      "sellerType": "dealer",
+      "originalUrl": "#",
+      "status": "active",
+      "firstSeenAt": "2026-11-20T12:00:00+01:00",
+      "priceHistory": [
+        {
+          "at": "2026-11-20T12:00:00+01:00",
+          "priceEur": 34400
+        }
+      ],
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v036-l1",
+      "vehicleId": "demo-v036",
+      "source": "autoscout24",
+      "priceEur": 53400,
+      "sellerType": "dealer",
+      "originalUrl": "#",
+      "status": "active",
+      "firstSeenAt": "2026-11-20T12:00:00+01:00",
+      "priceHistory": [
+        {
+          "at": "2026-11-20T12:00:00+01:00",
+          "priceEur": 53400
+        }
+      ],
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v037-l1",
+      "vehicleId": "demo-v037",
+      "source": "mobilede",
+      "priceEur": 28900,
+      "sellerType": "dealer",
+      "originalUrl": "#",
+      "status": "active",
+      "firstSeenAt": "2026-11-20T12:00:00+01:00",
+      "priceHistory": [
+        {
+          "at": "2026-11-20T12:00:00+01:00",
+          "priceEur": 28900
+        }
+      ],
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v037-l2",
+      "vehicleId": "demo-v037",
+      "source": "autoscout24",
+      "priceEur": 29400,
+      "sellerType": "dealer",
+      "originalUrl": "#",
+      "status": "active",
+      "firstSeenAt": "2026-11-20T12:00:00+01:00",
+      "priceHistory": [
+        {
+          "at": "2026-11-20T12:00:00+01:00",
+          "priceEur": 29400
+        }
+      ],
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v038-l1",
+      "vehicleId": "demo-v038",
+      "source": "autoscout24",
+      "priceEur": 32400,
+      "sellerType": "dealer",
+      "originalUrl": "#",
+      "status": "active",
+      "firstSeenAt": "2026-11-20T12:00:00+01:00",
+      "priceHistory": [
+        {
+          "at": "2026-11-20T12:00:00+01:00",
+          "priceEur": 33400
+        },
+        {
+          "at": "2026-11-24T08:00:00+01:00",
+          "priceEur": 32400
+        }
+      ],
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v039-l1",
+      "vehicleId": "demo-v039",
+      "source": "kleinanzeigen",
+      "priceEur": 36900,
+      "sellerType": "private",
+      "originalUrl": "#",
+      "status": "active",
+      "firstSeenAt": "2026-11-24T08:00:00+01:00",
+      "priceHistory": [
+        {
+          "at": "2026-11-24T08:00:00+01:00",
+          "priceEur": 36900
+        }
+      ],
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v040-l1",
+      "vehicleId": "demo-v040",
+      "source": "mobilede",
+      "priceEur": 41400,
+      "sellerType": "dealer",
+      "originalUrl": "#",
+      "status": "active",
+      "firstSeenAt": "2026-11-20T12:00:00+01:00",
+      "priceHistory": [
+        {
+          "at": "2026-11-20T12:00:00+01:00",
+          "priceEur": 41400
+        }
+      ],
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v040-l2",
+      "vehicleId": "demo-v040",
+      "source": "autoscout24",
+      "priceEur": 41900,
+      "sellerType": "dealer",
+      "originalUrl": "#",
+      "status": "active",
+      "firstSeenAt": "2026-11-20T12:00:00+01:00",
+      "priceHistory": [
+        {
+          "at": "2026-11-20T12:00:00+01:00",
+          "priceEur": 41900
+        }
+      ],
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v041-l1",
+      "vehicleId": "demo-v041",
+      "source": "autoscout24",
+      "priceEur": 25900,
+      "sellerType": "dealer",
+      "originalUrl": "#",
+      "status": "active",
+      "firstSeenAt": "2026-11-20T12:00:00+01:00",
+      "priceHistory": [
+        {
+          "at": "2026-11-20T12:00:00+01:00",
+          "priceEur": 25900
+        }
+      ],
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v042-l1",
+      "vehicleId": "demo-v042",
+      "source": "kleinanzeigen",
+      "priceEur": 44900,
+      "sellerType": "dealer",
+      "originalUrl": "#",
+      "status": "active",
+      "firstSeenAt": "2026-11-20T12:00:00+01:00",
+      "priceHistory": [
+        {
+          "at": "2026-11-20T12:00:00+01:00",
+          "priceEur": 44900
+        }
+      ],
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v043-l1",
+      "vehicleId": "demo-v043",
+      "source": "autoscout24",
+      "priceEur": 29900,
+      "sellerType": "dealer",
+      "originalUrl": "#",
+      "status": "active",
+      "firstSeenAt": "2026-11-20T12:00:00+01:00",
+      "priceHistory": [
+        {
+          "at": "2026-11-20T12:00:00+01:00",
+          "priceEur": 29900
+        }
+      ],
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v043-l2",
+      "vehicleId": "demo-v043",
+      "source": "kleinanzeigen",
+      "priceEur": 30400,
+      "sellerType": "private",
+      "originalUrl": "#",
+      "status": "active",
+      "firstSeenAt": "2026-11-20T12:00:00+01:00",
+      "priceHistory": [
+        {
+          "at": "2026-11-20T12:00:00+01:00",
+          "priceEur": 30400
+        }
+      ],
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v044-l1",
+      "vehicleId": "demo-v044",
+      "source": "kleinanzeigen",
+      "priceEur": 33400,
+      "sellerType": "private",
+      "originalUrl": "#",
+      "status": "active",
+      "firstSeenAt": "2026-11-20T12:00:00+01:00",
+      "priceHistory": [
+        {
+          "at": "2026-11-20T12:00:00+01:00",
+          "priceEur": 34400
+        },
+        {
+          "at": "2026-11-24T08:00:00+01:00",
+          "priceEur": 33400
+        }
+      ],
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v045-l1",
+      "vehicleId": "demo-v045",
+      "source": "mobilede",
+      "priceEur": 37900,
+      "sellerType": "dealer",
+      "originalUrl": "#",
+      "status": "active",
+      "firstSeenAt": "2026-11-24T08:00:00+01:00",
+      "priceHistory": [
+        {
+          "at": "2026-11-24T08:00:00+01:00",
+          "priceEur": 37900
+        }
+      ],
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v046-l1",
+      "vehicleId": "demo-v046",
+      "source": "autoscout24",
+      "priceEur": 42400,
+      "sellerType": "dealer",
+      "originalUrl": "#",
+      "status": "active",
+      "firstSeenAt": "2026-11-20T12:00:00+01:00",
+      "priceHistory": [
+        {
+          "at": "2026-11-20T12:00:00+01:00",
+          "priceEur": 42400
+        }
+      ],
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v046-l2",
+      "vehicleId": "demo-v046",
+      "source": "kleinanzeigen",
+      "priceEur": 42900,
+      "sellerType": "dealer",
+      "originalUrl": "#",
+      "status": "active",
+      "firstSeenAt": "2026-11-20T12:00:00+01:00",
+      "priceHistory": [
+        {
+          "at": "2026-11-20T12:00:00+01:00",
+          "priceEur": 42900
+        }
+      ],
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v047-l1",
+      "vehicleId": "demo-v047",
+      "source": "kleinanzeigen",
+      "priceEur": 26900,
+      "sellerType": "dealer",
+      "originalUrl": "#",
+      "status": "active",
+      "firstSeenAt": "2026-11-20T12:00:00+01:00",
+      "priceHistory": [
+        {
+          "at": "2026-11-20T12:00:00+01:00",
+          "priceEur": 26900
+        }
+      ],
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v048-l1",
+      "vehicleId": "demo-v048",
+      "source": "mobilede",
+      "priceEur": 45900,
+      "sellerType": "private",
+      "originalUrl": "#",
+      "status": "active",
+      "firstSeenAt": "2026-11-20T12:00:00+01:00",
+      "priceHistory": [
+        {
+          "at": "2026-11-20T12:00:00+01:00",
+          "priceEur": 45900
+        }
+      ],
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v049-l1",
+      "vehicleId": "demo-v049",
+      "source": "kleinanzeigen",
+      "priceEur": 29900,
+      "sellerType": "private",
+      "originalUrl": "#",
+      "status": "active",
+      "firstSeenAt": "2026-11-20T12:00:00+01:00",
+      "priceHistory": [
+        {
+          "at": "2026-11-20T12:00:00+01:00",
+          "priceEur": 29900
+        }
+      ],
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v049-l2",
+      "vehicleId": "demo-v049",
+      "source": "mobilede",
+      "priceEur": 30400,
+      "sellerType": "dealer",
+      "originalUrl": "#",
+      "status": "active",
+      "firstSeenAt": "2026-11-20T12:00:00+01:00",
+      "priceHistory": [
+        {
+          "at": "2026-11-20T12:00:00+01:00",
+          "priceEur": 30400
+        }
+      ],
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v050-l1",
+      "vehicleId": "demo-v050",
+      "source": "mobilede",
+      "priceEur": 33400,
+      "sellerType": "dealer",
+      "originalUrl": "#",
+      "status": "active",
+      "firstSeenAt": "2026-11-20T12:00:00+01:00",
+      "priceHistory": [
+        {
+          "at": "2026-11-20T12:00:00+01:00",
+          "priceEur": 34400
+        },
+        {
+          "at": "2026-11-24T08:00:00+01:00",
+          "priceEur": 33400
+        }
+      ],
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v051-l1",
+      "vehicleId": "demo-v051",
+      "source": "autoscout24",
+      "priceEur": 37900,
+      "sellerType": "dealer",
+      "originalUrl": "#",
+      "status": "active",
+      "firstSeenAt": "2026-11-24T08:00:00+01:00",
+      "priceHistory": [
+        {
+          "at": "2026-11-24T08:00:00+01:00",
+          "priceEur": 37900
+        }
+      ],
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v052-l1",
+      "vehicleId": "demo-v052",
+      "source": "kleinanzeigen",
+      "priceEur": 42400,
+      "sellerType": "dealer",
+      "originalUrl": "#",
+      "status": "active",
+      "firstSeenAt": "2026-11-20T12:00:00+01:00",
+      "priceHistory": [
+        {
+          "at": "2026-11-20T12:00:00+01:00",
+          "priceEur": 42400
+        }
+      ],
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v052-l2",
+      "vehicleId": "demo-v052",
+      "source": "mobilede",
+      "priceEur": 42900,
+      "sellerType": "private",
+      "originalUrl": "#",
+      "status": "active",
+      "firstSeenAt": "2026-11-20T12:00:00+01:00",
+      "priceHistory": [
+        {
+          "at": "2026-11-20T12:00:00+01:00",
+          "priceEur": 42900
+        }
+      ],
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v053-l1",
+      "vehicleId": "demo-v053",
+      "source": "mobilede",
+      "priceEur": 26900,
+      "sellerType": "private",
+      "originalUrl": "#",
+      "status": "active",
+      "firstSeenAt": "2026-11-20T12:00:00+01:00",
+      "priceHistory": [
+        {
+          "at": "2026-11-20T12:00:00+01:00",
+          "priceEur": 26900
+        }
+      ],
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v054-l1",
+      "vehicleId": "demo-v054",
+      "source": "autoscout24",
+      "priceEur": 45900,
+      "sellerType": "dealer",
+      "originalUrl": "#",
+      "status": "active",
+      "firstSeenAt": "2026-11-20T12:00:00+01:00",
+      "priceHistory": [
+        {
+          "at": "2026-11-20T12:00:00+01:00",
+          "priceEur": 45900
+        }
+      ],
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v055-l1",
+      "vehicleId": "demo-v055",
+      "source": "mobilede",
+      "priceEur": 34400,
+      "sellerType": "dealer",
+      "originalUrl": "#",
+      "status": "active",
+      "firstSeenAt": "2026-11-20T12:00:00+01:00",
+      "priceHistory": [
+        {
+          "at": "2026-11-20T12:00:00+01:00",
+          "priceEur": 34400
+        }
+      ],
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v055-l2",
+      "vehicleId": "demo-v055",
+      "source": "autoscout24",
+      "priceEur": 34900,
+      "sellerType": "dealer",
+      "originalUrl": "#",
+      "status": "active",
+      "firstSeenAt": "2026-11-20T12:00:00+01:00",
+      "priceHistory": [
+        {
+          "at": "2026-11-20T12:00:00+01:00",
+          "priceEur": 34900
+        }
+      ],
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v056-l1",
+      "vehicleId": "demo-v056",
+      "source": "autoscout24",
+      "priceEur": 37900,
+      "sellerType": "dealer",
+      "originalUrl": "#",
+      "status": "active",
+      "firstSeenAt": "2026-11-20T12:00:00+01:00",
+      "priceHistory": [
+        {
+          "at": "2026-11-20T12:00:00+01:00",
+          "priceEur": 38900
+        },
+        {
+          "at": "2026-11-24T08:00:00+01:00",
+          "priceEur": 37900
+        }
+      ],
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v057-l1",
+      "vehicleId": "demo-v057",
+      "source": "kleinanzeigen",
+      "priceEur": 42400,
+      "sellerType": "dealer",
+      "originalUrl": "#",
+      "status": "active",
+      "firstSeenAt": "2026-11-24T08:00:00+01:00",
+      "priceHistory": [
+        {
+          "at": "2026-11-24T08:00:00+01:00",
+          "priceEur": 42400
+        }
+      ],
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v058-l1",
+      "vehicleId": "demo-v058",
+      "source": "mobilede",
+      "priceEur": 46900,
+      "sellerType": "private",
+      "originalUrl": "#",
+      "status": "active",
+      "firstSeenAt": "2026-11-20T12:00:00+01:00",
+      "priceHistory": [
+        {
+          "at": "2026-11-20T12:00:00+01:00",
+          "priceEur": 46900
+        }
+      ],
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v058-l2",
+      "vehicleId": "demo-v058",
+      "source": "autoscout24",
+      "priceEur": 47400,
+      "sellerType": "dealer",
+      "originalUrl": "#",
+      "status": "active",
+      "firstSeenAt": "2026-11-20T12:00:00+01:00",
+      "priceHistory": [
+        {
+          "at": "2026-11-20T12:00:00+01:00",
+          "priceEur": 47400
+        }
+      ],
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v059-l1",
+      "vehicleId": "demo-v059",
+      "source": "autoscout24",
+      "priceEur": 31400,
+      "sellerType": "dealer",
+      "originalUrl": "#",
+      "status": "active",
+      "firstSeenAt": "2026-11-20T12:00:00+01:00",
+      "priceHistory": [
+        {
+          "at": "2026-11-20T12:00:00+01:00",
+          "priceEur": 31400
+        }
+      ],
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v060-l1",
+      "vehicleId": "demo-v060",
+      "source": "kleinanzeigen",
+      "priceEur": 50400,
+      "sellerType": "dealer",
+      "originalUrl": "#",
+      "status": "active",
+      "firstSeenAt": "2026-11-20T12:00:00+01:00",
+      "priceHistory": [
+        {
+          "at": "2026-11-20T12:00:00+01:00",
+          "priceEur": 50400
+        }
+      ],
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v061-l1",
+      "vehicleId": "demo-v061",
+      "source": "autoscout24",
+      "priceEur": 34400,
+      "sellerType": "dealer",
+      "originalUrl": "#",
+      "status": "active",
+      "firstSeenAt": "2026-11-20T12:00:00+01:00",
+      "priceHistory": [
+        {
+          "at": "2026-11-20T12:00:00+01:00",
+          "priceEur": 34400
+        }
+      ],
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v061-l2",
+      "vehicleId": "demo-v061",
+      "source": "kleinanzeigen",
+      "priceEur": 34900,
+      "sellerType": "dealer",
+      "originalUrl": "#",
+      "status": "active",
+      "firstSeenAt": "2026-11-20T12:00:00+01:00",
+      "priceHistory": [
+        {
+          "at": "2026-11-20T12:00:00+01:00",
+          "priceEur": 34900
+        }
+      ],
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v062-l1",
+      "vehicleId": "demo-v062",
+      "source": "kleinanzeigen",
+      "priceEur": 37900,
+      "sellerType": "dealer",
+      "originalUrl": "#",
+      "status": "active",
+      "firstSeenAt": "2026-11-20T12:00:00+01:00",
+      "priceHistory": [
+        {
+          "at": "2026-11-20T12:00:00+01:00",
+          "priceEur": 38900
+        },
+        {
+          "at": "2026-11-24T08:00:00+01:00",
+          "priceEur": 37900
+        }
+      ],
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v063-l1",
+      "vehicleId": "demo-v063",
+      "source": "mobilede",
+      "priceEur": 42400,
+      "sellerType": "private",
+      "originalUrl": "#",
+      "status": "active",
+      "firstSeenAt": "2026-11-24T08:00:00+01:00",
+      "priceHistory": [
+        {
+          "at": "2026-11-24T08:00:00+01:00",
+          "priceEur": 42400
+        }
+      ],
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v064-l1",
+      "vehicleId": "demo-v064",
+      "source": "autoscout24",
+      "priceEur": 46900,
+      "sellerType": "dealer",
+      "originalUrl": "#",
+      "status": "active",
+      "firstSeenAt": "2026-11-20T12:00:00+01:00",
+      "priceHistory": [
+        {
+          "at": "2026-11-20T12:00:00+01:00",
+          "priceEur": 46900
+        }
+      ],
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v064-l2",
+      "vehicleId": "demo-v064",
+      "source": "kleinanzeigen",
+      "priceEur": 47400,
+      "sellerType": "dealer",
+      "originalUrl": "#",
+      "status": "active",
+      "firstSeenAt": "2026-11-20T12:00:00+01:00",
+      "priceHistory": [
+        {
+          "at": "2026-11-20T12:00:00+01:00",
+          "priceEur": 47400
+        }
+      ],
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v065-l1",
+      "vehicleId": "demo-v065",
+      "source": "kleinanzeigen",
+      "priceEur": 31400,
+      "sellerType": "dealer",
+      "originalUrl": "#",
+      "status": "active",
+      "firstSeenAt": "2026-11-20T12:00:00+01:00",
+      "priceHistory": [
+        {
+          "at": "2026-11-20T12:00:00+01:00",
+          "priceEur": 31400
+        }
+      ],
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v066-l1",
+      "vehicleId": "demo-v066",
+      "source": "mobilede",
+      "priceEur": 50400,
+      "sellerType": "dealer",
+      "originalUrl": "#",
+      "status": "active",
+      "firstSeenAt": "2026-11-20T12:00:00+01:00",
+      "priceHistory": [
+        {
+          "at": "2026-11-20T12:00:00+01:00",
+          "priceEur": 50400
+        }
+      ],
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v067-l1",
+      "vehicleId": "demo-v067",
+      "source": "kleinanzeigen",
+      "priceEur": 20400,
+      "sellerType": "dealer",
+      "originalUrl": "#",
+      "status": "active",
+      "firstSeenAt": "2026-11-20T12:00:00+01:00",
+      "priceHistory": [
+        {
+          "at": "2026-11-20T12:00:00+01:00",
+          "priceEur": 20400
+        }
+      ],
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v067-l2",
+      "vehicleId": "demo-v067",
+      "source": "mobilede",
+      "priceEur": 20900,
+      "sellerType": "private",
+      "originalUrl": "#",
+      "status": "active",
+      "firstSeenAt": "2026-11-20T12:00:00+01:00",
+      "priceHistory": [
+        {
+          "at": "2026-11-20T12:00:00+01:00",
+          "priceEur": 20900
+        }
+      ],
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v068-l1",
+      "vehicleId": "demo-v068",
+      "source": "mobilede",
+      "priceEur": 23900,
+      "sellerType": "private",
+      "originalUrl": "#",
+      "status": "active",
+      "firstSeenAt": "2026-11-20T12:00:00+01:00",
+      "priceHistory": [
+        {
+          "at": "2026-11-20T12:00:00+01:00",
+          "priceEur": 24900
+        },
+        {
+          "at": "2026-11-24T08:00:00+01:00",
+          "priceEur": 23900
+        }
+      ],
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v069-l1",
+      "vehicleId": "demo-v069",
+      "source": "autoscout24",
+      "priceEur": 28400,
+      "sellerType": "dealer",
+      "originalUrl": "#",
+      "status": "active",
+      "firstSeenAt": "2026-11-24T08:00:00+01:00",
+      "priceHistory": [
+        {
+          "at": "2026-11-24T08:00:00+01:00",
+          "priceEur": 28400
+        }
+      ],
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v070-l1",
+      "vehicleId": "demo-v070",
+      "source": "kleinanzeigen",
+      "priceEur": 32900,
+      "sellerType": "dealer",
+      "originalUrl": "#",
+      "status": "active",
+      "firstSeenAt": "2026-11-20T12:00:00+01:00",
+      "priceHistory": [
+        {
+          "at": "2026-11-20T12:00:00+01:00",
+          "priceEur": 32900
+        }
+      ],
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v070-l2",
+      "vehicleId": "demo-v070",
+      "source": "mobilede",
+      "priceEur": 33400,
+      "sellerType": "dealer",
+      "originalUrl": "#",
+      "status": "active",
+      "firstSeenAt": "2026-11-20T12:00:00+01:00",
+      "priceHistory": [
+        {
+          "at": "2026-11-20T12:00:00+01:00",
+          "priceEur": 33400
+        }
+      ],
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v071-l1",
+      "vehicleId": "demo-v071",
+      "source": "mobilede",
+      "priceEur": 17400,
+      "sellerType": "dealer",
+      "originalUrl": "#",
+      "status": "active",
+      "firstSeenAt": "2026-11-20T12:00:00+01:00",
+      "priceHistory": [
+        {
+          "at": "2026-11-20T12:00:00+01:00",
+          "priceEur": 17400
+        }
+      ],
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v072-l1",
+      "vehicleId": "demo-v072",
+      "source": "autoscout24",
+      "priceEur": 36400,
+      "sellerType": "private",
+      "originalUrl": "#",
+      "status": "active",
+      "firstSeenAt": "2026-11-20T12:00:00+01:00",
+      "priceHistory": [
+        {
+          "at": "2026-11-20T12:00:00+01:00",
+          "priceEur": 36400
+        }
+      ],
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v073-l1",
+      "vehicleId": "demo-v073",
+      "source": "mobilede",
+      "priceEur": 39400,
+      "sellerType": "private",
+      "originalUrl": "#",
+      "status": "active",
+      "firstSeenAt": "2026-11-20T12:00:00+01:00",
+      "priceHistory": [
+        {
+          "at": "2026-11-20T12:00:00+01:00",
+          "priceEur": 39400
+        }
+      ],
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v073-l2",
+      "vehicleId": "demo-v073",
+      "source": "autoscout24",
+      "priceEur": 39900,
+      "sellerType": "dealer",
+      "originalUrl": "#",
+      "status": "active",
+      "firstSeenAt": "2026-11-20T12:00:00+01:00",
+      "priceHistory": [
+        {
+          "at": "2026-11-20T12:00:00+01:00",
+          "priceEur": 39900
+        }
+      ],
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v074-l1",
+      "vehicleId": "demo-v074",
+      "source": "autoscout24",
+      "priceEur": 42900,
+      "sellerType": "dealer",
+      "originalUrl": "#",
+      "status": "active",
+      "firstSeenAt": "2026-11-20T12:00:00+01:00",
+      "priceHistory": [
+        {
+          "at": "2026-11-20T12:00:00+01:00",
+          "priceEur": 43900
+        },
+        {
+          "at": "2026-11-24T08:00:00+01:00",
+          "priceEur": 42900
+        }
+      ],
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v075-l1",
+      "vehicleId": "demo-v075",
+      "source": "kleinanzeigen",
+      "priceEur": 47400,
+      "sellerType": "dealer",
+      "originalUrl": "#",
+      "status": "active",
+      "firstSeenAt": "2026-11-24T08:00:00+01:00",
+      "priceHistory": [
+        {
+          "at": "2026-11-24T08:00:00+01:00",
+          "priceEur": 47400
+        }
+      ],
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v076-l1",
+      "vehicleId": "demo-v076",
+      "source": "mobilede",
+      "priceEur": 51900,
+      "sellerType": "dealer",
+      "originalUrl": "#",
+      "status": "active",
+      "firstSeenAt": "2026-11-20T12:00:00+01:00",
+      "priceHistory": [
+        {
+          "at": "2026-11-20T12:00:00+01:00",
+          "priceEur": 51900
+        }
+      ],
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v076-l2",
+      "vehicleId": "demo-v076",
+      "source": "autoscout24",
+      "priceEur": 52400,
+      "sellerType": "private",
+      "originalUrl": "#",
+      "status": "active",
+      "firstSeenAt": "2026-11-20T12:00:00+01:00",
+      "priceHistory": [
+        {
+          "at": "2026-11-20T12:00:00+01:00",
+          "priceEur": 52400
+        }
+      ],
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v077-l1",
+      "vehicleId": "demo-v077",
+      "source": "autoscout24",
+      "priceEur": 36400,
+      "sellerType": "private",
+      "originalUrl": "#",
+      "status": "active",
+      "firstSeenAt": "2026-11-20T12:00:00+01:00",
+      "priceHistory": [
+        {
+          "at": "2026-11-20T12:00:00+01:00",
+          "priceEur": 36400
+        }
+      ],
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v078-l1",
+      "vehicleId": "demo-v078",
+      "source": "kleinanzeigen",
+      "priceEur": 55400,
+      "sellerType": "dealer",
+      "originalUrl": "#",
+      "status": "active",
+      "firstSeenAt": "2026-11-20T12:00:00+01:00",
+      "priceHistory": [
+        {
+          "at": "2026-11-20T12:00:00+01:00",
+          "priceEur": 55400
+        }
+      ],
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v079-l1",
+      "vehicleId": "demo-v079",
+      "source": "autoscout24",
+      "priceEur": 18400,
+      "sellerType": "dealer",
+      "originalUrl": "#",
+      "status": "active",
+      "firstSeenAt": "2026-11-20T12:00:00+01:00",
+      "priceHistory": [
+        {
+          "at": "2026-11-20T12:00:00+01:00",
+          "priceEur": 18400
+        }
+      ],
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v079-l2",
+      "vehicleId": "demo-v079",
+      "source": "kleinanzeigen",
+      "priceEur": 18900,
+      "sellerType": "dealer",
+      "originalUrl": "#",
+      "status": "active",
+      "firstSeenAt": "2026-11-20T12:00:00+01:00",
+      "priceHistory": [
+        {
+          "at": "2026-11-20T12:00:00+01:00",
+          "priceEur": 18900
+        }
+      ],
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v080-l1",
+      "vehicleId": "demo-v080",
+      "source": "kleinanzeigen",
+      "priceEur": 21900,
+      "sellerType": "dealer",
+      "originalUrl": "#",
+      "status": "active",
+      "firstSeenAt": "2026-11-20T12:00:00+01:00",
+      "priceHistory": [
+        {
+          "at": "2026-11-20T12:00:00+01:00",
+          "priceEur": 22900
+        },
+        {
+          "at": "2026-11-24T08:00:00+01:00",
+          "priceEur": 21900
+        }
+      ],
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v081-l1",
+      "vehicleId": "demo-v081",
+      "source": "mobilede",
+      "priceEur": 26400,
+      "sellerType": "dealer",
+      "originalUrl": "#",
+      "status": "active",
+      "firstSeenAt": "2026-11-20T12:00:00+01:00",
+      "priceHistory": [
+        {
+          "at": "2026-11-20T12:00:00+01:00",
+          "priceEur": 26400
+        }
+      ],
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v082-l1",
+      "vehicleId": "demo-v082",
+      "source": "kleinanzeigen",
+      "priceEur": 13900,
+      "sellerType": "dealer",
+      "originalUrl": "#",
+      "status": "active",
+      "firstSeenAt": "2026-11-20T12:00:00+01:00",
+      "priceHistory": [
+        {
+          "at": "2026-11-20T12:00:00+01:00",
+          "priceEur": 13900
+        }
+      ],
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v082-l2",
+      "vehicleId": "demo-v082",
+      "source": "mobilede",
+      "priceEur": 14400,
+      "sellerType": "dealer",
+      "originalUrl": "#",
+      "status": "active",
+      "firstSeenAt": "2026-11-20T12:00:00+01:00",
+      "priceHistory": [
+        {
+          "at": "2026-11-20T12:00:00+01:00",
+          "priceEur": 14400
+        }
+      ],
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v083-l1",
+      "vehicleId": "demo-v083",
+      "source": "mobilede",
+      "priceEur": 17400,
+      "sellerType": "dealer",
+      "originalUrl": "#",
+      "status": "active",
+      "firstSeenAt": "2026-11-20T12:00:00+01:00",
+      "priceHistory": [
+        {
+          "at": "2026-11-20T12:00:00+01:00",
+          "priceEur": 18400
+        },
+        {
+          "at": "2026-11-24T08:00:00+01:00",
+          "priceEur": 17400
+        }
+      ],
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v084-l1",
+      "vehicleId": "demo-v084",
+      "source": "autoscout24",
+      "priceEur": 21900,
+      "sellerType": "private",
+      "originalUrl": "#",
+      "status": "active",
+      "firstSeenAt": "2026-11-20T12:00:00+01:00",
+      "priceHistory": [
+        {
+          "at": "2026-11-20T12:00:00+01:00",
+          "priceEur": 21900
+        }
+      ],
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v085-l1",
+      "vehicleId": "demo-v085",
+      "source": "mobilede",
+      "priceEur": 11900,
+      "sellerType": "dealer",
+      "originalUrl": "#",
+      "status": "active",
+      "firstSeenAt": "2026-11-20T12:00:00+01:00",
+      "priceHistory": [
+        {
+          "at": "2026-11-20T12:00:00+01:00",
+          "priceEur": 11900
+        }
+      ],
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v085-l2",
+      "vehicleId": "demo-v085",
+      "source": "autoscout24",
+      "priceEur": 12400,
+      "sellerType": "private",
+      "originalUrl": "#",
+      "status": "active",
+      "firstSeenAt": "2026-11-20T12:00:00+01:00",
+      "priceHistory": [
+        {
+          "at": "2026-11-20T12:00:00+01:00",
+          "priceEur": 12400
+        }
+      ],
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v086-l1",
+      "vehicleId": "demo-v086",
+      "source": "autoscout24",
+      "priceEur": 15400,
+      "sellerType": "private",
+      "originalUrl": "#",
+      "status": "active",
+      "firstSeenAt": "2026-11-20T12:00:00+01:00",
+      "priceHistory": [
+        {
+          "at": "2026-11-20T12:00:00+01:00",
+          "priceEur": 16400
+        },
+        {
+          "at": "2026-11-24T08:00:00+01:00",
+          "priceEur": 15400
+        }
+      ],
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v087-l1",
+      "vehicleId": "demo-v087",
+      "source": "kleinanzeigen",
+      "priceEur": 19900,
+      "sellerType": "dealer",
+      "originalUrl": "#",
+      "status": "active",
+      "firstSeenAt": "2026-11-20T12:00:00+01:00",
+      "priceHistory": [
+        {
+          "at": "2026-11-20T12:00:00+01:00",
+          "priceEur": 19900
+        }
+      ],
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v088-l1",
+      "vehicleId": "demo-v088",
+      "source": "autoscout24",
+      "priceEur": 16400,
+      "sellerType": "private",
+      "originalUrl": "#",
+      "status": "active",
+      "firstSeenAt": "2026-11-20T12:00:00+01:00",
+      "priceHistory": [
+        {
+          "at": "2026-11-20T12:00:00+01:00",
+          "priceEur": 16400
+        }
+      ],
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v088-l2",
+      "vehicleId": "demo-v088",
+      "source": "kleinanzeigen",
+      "priceEur": 16900,
+      "sellerType": "dealer",
+      "originalUrl": "#",
+      "status": "active",
+      "firstSeenAt": "2026-11-20T12:00:00+01:00",
+      "priceHistory": [
+        {
+          "at": "2026-11-20T12:00:00+01:00",
+          "priceEur": 16900
+        }
+      ],
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v089-l1",
+      "vehicleId": "demo-v089",
+      "source": "kleinanzeigen",
+      "priceEur": 19900,
+      "sellerType": "dealer",
+      "originalUrl": "#",
+      "status": "active",
+      "firstSeenAt": "2026-11-20T12:00:00+01:00",
+      "priceHistory": [
+        {
+          "at": "2026-11-20T12:00:00+01:00",
+          "priceEur": 20900
+        },
+        {
+          "at": "2026-11-24T08:00:00+01:00",
+          "priceEur": 19900
+        }
+      ],
+      "isSynthetic": true
+    },
+    {
+      "id": "demo-v090-l1",
+      "vehicleId": "demo-v090",
+      "source": "mobilede",
+      "priceEur": 24400,
+      "sellerType": "dealer",
+      "originalUrl": "#",
+      "status": "active",
+      "firstSeenAt": "2026-11-20T12:00:00+01:00",
+      "priceHistory": [
+        {
+          "at": "2026-11-20T12:00:00+01:00",
+          "priceEur": 24400
+        }
+      ],
+      "isSynthetic": true
+    }
+  ],
+  "marketEvents": [
+    {
+      "kind": "price_reduced",
+      "vehicleId": "demo-v002",
+      "listingId": "demo-v002-l1",
+      "at": "2026-11-24T08:00:00+01:00",
+      "previousPriceEur": 30400,
+      "priceEur": 29400
+    },
+    {
+      "kind": "listing_added",
+      "vehicleId": "demo-v003",
+      "listingId": "demo-v003-l1",
+      "at": "2026-11-24T08:00:00+01:00"
+    },
+    {
+      "kind": "price_reduced",
+      "vehicleId": "demo-v008",
+      "listingId": "demo-v008-l1",
+      "at": "2026-11-24T08:00:00+01:00",
+      "previousPriceEur": 40400,
+      "priceEur": 39400
+    },
+    {
+      "kind": "listing_added",
+      "vehicleId": "demo-v009",
+      "listingId": "demo-v009-l1",
+      "at": "2026-11-24T08:00:00+01:00"
+    },
+    {
+      "kind": "price_reduced",
+      "vehicleId": "demo-v014",
+      "listingId": "demo-v014-l1",
+      "at": "2026-11-24T08:00:00+01:00",
+      "previousPriceEur": 20400,
+      "priceEur": 19400
+    },
+    {
+      "kind": "listing_added",
+      "vehicleId": "demo-v015",
+      "listingId": "demo-v015-l1",
+      "at": "2026-11-24T08:00:00+01:00"
+    },
+    {
+      "kind": "price_reduced",
+      "vehicleId": "demo-v020",
+      "listingId": "demo-v020-l1",
+      "at": "2026-11-24T08:00:00+01:00",
+      "previousPriceEur": 37400,
+      "priceEur": 36400
+    },
+    {
+      "kind": "listing_added",
+      "vehicleId": "demo-v021",
+      "listingId": "demo-v021-l1",
+      "at": "2026-11-24T08:00:00+01:00"
+    },
+    {
+      "kind": "price_reduced",
+      "vehicleId": "demo-v026",
+      "listingId": "demo-v026-l1",
+      "at": "2026-11-24T08:00:00+01:00",
+      "previousPriceEur": 39400,
+      "priceEur": 38400
+    },
+    {
+      "kind": "listing_added",
+      "vehicleId": "demo-v027",
+      "listingId": "demo-v027-l1",
+      "at": "2026-11-24T08:00:00+01:00"
+    },
+    {
+      "kind": "price_reduced",
+      "vehicleId": "demo-v032",
+      "listingId": "demo-v032-l1",
+      "at": "2026-11-24T08:00:00+01:00",
+      "previousPriceEur": 41900,
+      "priceEur": 40900
+    },
+    {
+      "kind": "listing_added",
+      "vehicleId": "demo-v033",
+      "listingId": "demo-v033-l1",
+      "at": "2026-11-24T08:00:00+01:00"
+    },
+    {
+      "kind": "price_reduced",
+      "vehicleId": "demo-v038",
+      "listingId": "demo-v038-l1",
+      "at": "2026-11-24T08:00:00+01:00",
+      "previousPriceEur": 33400,
+      "priceEur": 32400
+    },
+    {
+      "kind": "listing_added",
+      "vehicleId": "demo-v039",
+      "listingId": "demo-v039-l1",
+      "at": "2026-11-24T08:00:00+01:00"
+    },
+    {
+      "kind": "price_reduced",
+      "vehicleId": "demo-v044",
+      "listingId": "demo-v044-l1",
+      "at": "2026-11-24T08:00:00+01:00",
+      "previousPriceEur": 34400,
+      "priceEur": 33400
+    },
+    {
+      "kind": "listing_added",
+      "vehicleId": "demo-v045",
+      "listingId": "demo-v045-l1",
+      "at": "2026-11-24T08:00:00+01:00"
+    },
+    {
+      "kind": "price_reduced",
+      "vehicleId": "demo-v050",
+      "listingId": "demo-v050-l1",
+      "at": "2026-11-24T08:00:00+01:00",
+      "previousPriceEur": 34400,
+      "priceEur": 33400
+    },
+    {
+      "kind": "listing_added",
+      "vehicleId": "demo-v051",
+      "listingId": "demo-v051-l1",
+      "at": "2026-11-24T08:00:00+01:00"
+    },
+    {
+      "kind": "price_reduced",
+      "vehicleId": "demo-v056",
+      "listingId": "demo-v056-l1",
+      "at": "2026-11-24T08:00:00+01:00",
+      "previousPriceEur": 38900,
+      "priceEur": 37900
+    },
+    {
+      "kind": "listing_added",
+      "vehicleId": "demo-v057",
+      "listingId": "demo-v057-l1",
+      "at": "2026-11-24T08:00:00+01:00"
+    },
+    {
+      "kind": "price_reduced",
+      "vehicleId": "demo-v062",
+      "listingId": "demo-v062-l1",
+      "at": "2026-11-24T08:00:00+01:00",
+      "previousPriceEur": 38900,
+      "priceEur": 37900
+    },
+    {
+      "kind": "listing_added",
+      "vehicleId": "demo-v063",
+      "listingId": "demo-v063-l1",
+      "at": "2026-11-24T08:00:00+01:00"
+    },
+    {
+      "kind": "price_reduced",
+      "vehicleId": "demo-v068",
+      "listingId": "demo-v068-l1",
+      "at": "2026-11-24T08:00:00+01:00",
+      "previousPriceEur": 24900,
+      "priceEur": 23900
+    },
+    {
+      "kind": "listing_added",
+      "vehicleId": "demo-v069",
+      "listingId": "demo-v069-l1",
+      "at": "2026-11-24T08:00:00+01:00"
+    },
+    {
+      "kind": "price_reduced",
+      "vehicleId": "demo-v074",
+      "listingId": "demo-v074-l1",
+      "at": "2026-11-24T08:00:00+01:00",
+      "previousPriceEur": 43900,
+      "priceEur": 42900
+    },
+    {
+      "kind": "listing_added",
+      "vehicleId": "demo-v075",
+      "listingId": "demo-v075-l1",
+      "at": "2026-11-24T08:00:00+01:00"
+    },
+    {
+      "kind": "price_reduced",
+      "vehicleId": "demo-v080",
+      "listingId": "demo-v080-l1",
+      "at": "2026-11-24T08:00:00+01:00",
+      "previousPriceEur": 22900,
+      "priceEur": 21900
+    },
+    {
+      "kind": "price_reduced",
+      "vehicleId": "demo-v083",
+      "listingId": "demo-v083-l1",
+      "at": "2026-11-24T08:00:00+01:00",
+      "previousPriceEur": 18400,
+      "priceEur": 17400
+    },
+    {
+      "kind": "price_reduced",
+      "vehicleId": "demo-v086",
+      "listingId": "demo-v086-l1",
+      "at": "2026-11-24T08:00:00+01:00",
+      "previousPriceEur": 16400,
+      "priceEur": 15400
+    },
+    {
+      "kind": "price_reduced",
+      "vehicleId": "demo-v089",
+      "listingId": "demo-v089-l1",
+      "at": "2026-11-24T08:00:00+01:00",
+      "previousPriceEur": 20900,
+      "priceEur": 19900
+    }
+  ],
+  "profile": {
+    "id": "demo-profile",
+    "name": "Example vehicle search",
+    "filters": {
+      "makes": [
+        "Mercedes-Benz",
+        "BMW",
+        "Audi"
+      ],
+      "minPowerPs": 350,
+      "minRegistrationYear": 2018,
+      "maxPriceEur": 38000,
+      "maxMileageKm": 120000,
+      "bodyTypes": [
+        "Limousine",
+        "Coupé",
+        "Cabrio",
+        "Gran Coupé",
+        "Sportback"
+      ],
+      "fuels": [
+        "Benzin"
+      ],
+      "excludedColors": [
+        "Weiß"
+      ],
+      "includeUnknownColor": false
+    },
+    "branches": [
+      {
+        "id": "bmw",
+        "name": "Nur BMW",
+        "overrides": {
+          "makes": [
+            "BMW"
+          ]
+        }
+      },
+      {
+        "id": "mercedes",
+        "name": "Nur Mercedes",
+        "overrides": {
+          "makes": [
+            "Mercedes-Benz"
+          ]
+        }
+      },
+      {
+        "id": "v8",
+        "name": "Nur V8",
+        "overrides": {
+          "cylinders": [
+            8
+          ]
+        }
+      },
+      {
+        "id": "coupe",
+        "name": "Nur Coupés",
+        "overrides": {
+          "bodyTypes": [
+            "Coupé"
+          ]
+        }
+      },
+      {
+        "id": "budget",
+        "name": "Bis 30.000 €",
+        "overrides": {
+          "maxPriceEur": 30000
+        }
+      }
+    ],
+    "lastVisitAt": "2026-11-23T18:00:00+01:00",
+    "favoriteVehicleIds": [],
+    "hiddenVehicleIds": [],
+    "seenVehicleIds": [],
+    "compareVehicleIds": []
+  },
+  "costAssumptions": {
+    "annualMileageKm": 15000,
+    "petrolEurPerL": 1.8,
+    "dieselEurPerL": 1.7,
+    "kind": "illustrative editable demo assumptions"
+  }
+}
